@@ -20,3 +20,59 @@ models:
     description: "Provider-level quality metrics"
     config:
       materialized: table
+
+  - name: mart_patient_360
+    description: >
+      Unified patient record aggregating demographics, encounter history,
+      diagnoses, medications, lab results, and financial data into a single
+      patient-grain table. SSN is SHA-256 hashed for HIPAA compliance.
+    config:
+      materialized: table
+      schema: marts_pii
+    meta:
+      contains_pii: true
+      owner: data-governance
+      compliance: HIPAA
+    columns:
+      - name: patient_id
+        description: "Primary key — unique patient medical record number"
+      - name: patient_name
+        description: "Patient full name from registration (PII)"
+      - name: date_of_birth
+        description: "Patient date of birth (PII/PHI)"
+      - name: blood_type
+        description: "Patient blood type"
+      - name: insurance_id
+        description: "Insurance policy identifier"
+      - name: ssn_hash
+        description: "SHA-256 hash of SSN — raw SSN is never exposed downstream"
+      - name: phone
+        description: "Patient phone number (PII)"
+      - name: email
+        description: "Patient email address (PII)"
+      - name: address
+        description: "Patient mailing address (PII)"
+      - name: primary_provider_name
+        description: "Name of the most recent attending provider, derived from stg_providers via encounter history"
+      - name: total_encounters
+        description: "Count of all encounters for this patient"
+      - name: first_encounter_date
+        description: "Date of the patient's earliest encounter"
+      - name: last_encounter_date
+        description: "Date of the patient's most recent encounter"
+      - name: unique_diagnosis_count
+        description: "Count of distinct ICD diagnosis codes across all encounters"
+      - name: primary_diagnosis_codes
+        description: "Comma-separated list of all distinct diagnosis codes"
+      - name: unique_medication_count
+        description: "Count of distinct medications prescribed across all encounters"
+      - name: total_lab_tests
+        description: "Count of all lab tests ordered for this patient"
+      - name: abnormal_lab_count
+        description: "Count of lab results flagged as abnormal"
+      - name: lifetime_charges_dollars
+        description: "Total billed amount across all claims, converted from cents to dollars"
+      - name: lifetime_paid_dollars
+        description: "Total paid amount across all claims, converted from cents to dollars"
+      - name: patient_registered_at
+        description: "Timestamp when the patient record was created"
