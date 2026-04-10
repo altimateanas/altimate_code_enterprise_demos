@@ -1,0 +1,64 @@
+# dbt_project.yml — MedFlow Analytics
+# Auto-generated for the healthcare demo repository
+
+name: 'medflow_analytics'
+version: '1.0.0'
+config-version: 2
+
+profile: 'medflow-analytics'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+  - "logs"
+
+
+models:
+  medflow_analytics:
+    staging:
+      +materialized: view
+      +schema: staging
+      +tags: ['staging']
+      +docs:
+        show: true
+    intermediate:
+      +materialized: table
+      +schema: intermediate
+      +tags: ['intermediate']
+    marts:
+      +materialized: table
+      +schema: marts
+      +tags: ['marts']
+      pii:
+        +materialized: table
+        +schema: marts_pii
+        +tags: ['pii', 'restricted']
+        +meta:
+          contains_pii: true
+          compliance_framework: 'HIPAA'
+
+seeds:
+  medflow_analytics:
+    +schema: raw
+    +quote_columns: false
+
+vars:
+  company_name: 'MedFlow'
+  compliance_framework: 'HIPAA'
+  hipaa_mode: true
+  phi_encryption_key_env: 'PHI_ENCRYPTION_KEY'
+  sensitive_data_type: 'PHI, SSNs, diagnosis codes, treatment records'
+
+on-run-start:
+  - "{{ log('Starting MedFlow dbt run', info=True) }}"
+
+on-run-end:
+  - "{{ log('Completed MedFlow dbt run', info=True) }}"

@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: mart_readmission_rates
+    description: "30-day readmission rates by department, provider, diagnosis"
+    config:
+      materialized: table
+
+  - name: mart_department_utilization
+    description: "Bed occupancy, average LOS, volume by department"
+    config:
+      materialized: table
+
+  - name: mart_claim_summary
+    description: "Claim approval/denial rates, AR aging, payer mix"
+    config:
+      materialized: table
+
+  - name: mart_provider_scorecard
+    description: "Provider-level quality metrics"
+    config:
+      materialized: table

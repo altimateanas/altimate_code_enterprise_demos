@@ -1,0 +1,1001 @@
+diagnosis_id,encounter_id,diagnosis_code,description,is_primary,diagnosed_at
+DX_00000001,ENC_00000065,I10,Essential (primary) hypertension,True,2024-07-13
+DX_00000002,ENC_00000574,G43.909,"Migraine, unspecified, not intractable",True,2024-09-30
+DX_00000003,ENC_00000465,I48.91,Unspecified atrial fibrillation,True,2024-11-11
+DX_00000004,ENC_00000258,E11.9,Type 2 diabetes mellitus without complications,True,2024-01-09
+DX_00000005,ENC_00000646,R07.9,"Chest pain, unspecified",True,2023-12-15
+DX_00000006,ENC_00000634,J45.909,"Unspecified asthma, uncomplicated",True,2023-03-08
+DX_00000007,ENC_00000331,G43.909,"Migraine, unspecified, not intractable",True,2023-11-26
+DX_00000008,ENC_00000501,B34.9,"Viral infection, unspecified",True,2023-07-13
+DX_00000009,ENC_00000683,I50.9,"Heart failure, unspecified",True,2023-06-04
+DX_00000010,ENC_00000210,M79.3,"Panniculitis, unspecified",True,2023-06-09
+DX_00000011,ENC_00000808,G47.33,Obstructive sleep apnea,True,2024-11-26
+DX_00000012,ENC_00000089,D64.9,"Anemia, unspecified",True,2023-09-23
+DX_00000013,ENC_00000679,N18.3,"Chronic kidney disease, stage 3",True,2023-06-17
+DX_00000014,ENC_00000028,I48.91,Unspecified atrial fibrillation,True,2023-05-25
+DX_00000015,ENC_00000238,D64.9,"Anemia, unspecified",True,2023-07-05
+DX_00000016,ENC_00000336,J18.9,"Pneumonia, unspecified organism",True,2024-02-27
+DX_00000017,ENC_00000063,E78.5,"Dyslipidemia, unspecified",True,2024-04-01
+DX_00000018,ENC_00000960,N39.0,"Urinary tract infection, site not specified",True,2023-12-11
+DX_00000019,ENC_00000767,Z87.891,Personal history of nicotine dependence,True,2024-07-07
+DX_00000020,ENC_00000908,R10.9,Unspecified abdominal pain,True,2024-05-30
+DX_00000021,ENC_00000553,M54.5,Low back pain,True,2024-12-05
+DX_00000022,ENC_00000500,R07.9,"Chest pain, unspecified",True,2023-04-14
+DX_00000023,ENC_00000541,B34.9,"Viral infection, unspecified",True,2023-09-04
+DX_00000024,ENC_00000791,R10.9,Unspecified abdominal pain,True,2023-01-23
+DX_00000025,ENC_00000469,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2024-06-08
+DX_00000026,ENC_00000592,N18.3,"Chronic kidney disease, stage 3",True,2023-05-24
+DX_00000027,ENC_00000051,L03.90,"Cellulitis, unspecified",True,2024-12-30
+DX_00000028,ENC_00000112,L03.90,"Cellulitis, unspecified",True,2024-11-25
+DX_00000029,ENC_00000873,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",True,2023-07-12
+DX_00000030,ENC_00000301,E03.9,"Hypothyroidism, unspecified",True,2024-04-09
+DX_00000031,ENC_00000090,F32.9,"Major depressive disorder, single episode, unspecified",True,2024-01-10
+DX_00000032,ENC_00000229,N18.3,"Chronic kidney disease, stage 3",True,2024-11-07
+DX_00000033,ENC_00000150,B34.9,"Viral infection, unspecified",True,2024-11-22
+DX_00000034,ENC_00000755,I50.9,"Heart failure, unspecified",True,2024-09-20
+DX_00000035,ENC_00000138,J20.9,"Acute bronchitis, unspecified",True,2023-09-23
+DX_00000036,ENC_00000135,R10.9,Unspecified abdominal pain,True,2024-01-13
+DX_00000037,ENC_00000457,R10.9,Unspecified abdominal pain,True,2024-07-03
+DX_00000038,ENC_00000601,I10,Essential (primary) hypertension,True,2024-07-09
+DX_00000039,ENC_00000494,N18.3,"Chronic kidney disease, stage 3",True,2023-03-15
+DX_00000040,ENC_00000527,M79.3,"Panniculitis, unspecified",True,2024-03-13
+DX_00000041,ENC_00000333,J06.9,"Acute upper respiratory infection, unspecified",True,2023-08-14
+DX_00000042,ENC_00000362,L03.90,"Cellulitis, unspecified",True,2023-11-04
+DX_00000043,ENC_00000174,K58.9,Irritable bowel syndrome without diarrhea,True,2023-12-14
+DX_00000044,ENC_00000602,N18.3,"Chronic kidney disease, stage 3",True,2024-04-20
+DX_00000045,ENC_00000213,M54.5,Low back pain,True,2023-11-11
+DX_00000046,ENC_00000343,R07.9,"Chest pain, unspecified",True,2024-06-08
+DX_00000047,ENC_00000061,R07.9,"Chest pain, unspecified",True,2024-02-29
+DX_00000048,ENC_00000876,M17.11,"Primary osteoarthritis, right knee",True,2024-06-07
+DX_00000049,ENC_00000732,E03.9,"Hypothyroidism, unspecified",True,2024-07-15
+DX_00000050,ENC_00000061,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",False,2023-09-06
+DX_00000051,ENC_00000819,M54.5,Low back pain,True,2024-09-22
+DX_00000052,ENC_00000678,M17.11,"Primary osteoarthritis, right knee",True,2024-07-22
+DX_00000053,ENC_00000524,Z87.891,Personal history of nicotine dependence,True,2023-07-01
+DX_00000054,ENC_00000216,I48.91,Unspecified atrial fibrillation,True,2023-04-16
+DX_00000055,ENC_00000589,E11.9,Type 2 diabetes mellitus without complications,True,2023-07-10
+DX_00000056,ENC_00000744,E03.9,"Hypothyroidism, unspecified",True,2023-05-17
+DX_00000057,ENC_00000624,I48.91,Unspecified atrial fibrillation,True,2024-11-30
+DX_00000058,ENC_00000578,E03.9,"Hypothyroidism, unspecified",True,2023-04-30
+DX_00000059,ENC_00000694,N18.3,"Chronic kidney disease, stage 3",True,2023-03-13
+DX_00000060,ENC_00000423,G43.909,"Migraine, unspecified, not intractable",True,2023-05-11
+DX_00000061,ENC_00000716,E11.9,Type 2 diabetes mellitus without complications,True,2024-04-01
+DX_00000062,ENC_00000423,J45.909,"Unspecified asthma, uncomplicated",False,2024-04-23
+DX_00000063,ENC_00000371,J18.9,"Pneumonia, unspecified organism",True,2023-02-21
+DX_00000064,ENC_00000206,L03.90,"Cellulitis, unspecified",True,2024-07-27
+DX_00000065,ENC_00000286,J18.9,"Pneumonia, unspecified organism",True,2023-04-29
+DX_00000066,ENC_00000105,J20.9,"Acute bronchitis, unspecified",True,2023-09-21
+DX_00000067,ENC_00000754,E78.5,"Dyslipidemia, unspecified",True,2023-08-27
+DX_00000068,ENC_00000747,M79.3,"Panniculitis, unspecified",True,2023-12-17
+DX_00000069,ENC_00000688,G47.33,Obstructive sleep apnea,True,2023-09-12
+DX_00000070,ENC_00000723,M54.5,Low back pain,True,2024-11-15
+DX_00000071,ENC_00000543,L03.90,"Cellulitis, unspecified",True,2023-11-05
+DX_00000072,ENC_00000747,I50.9,"Heart failure, unspecified",False,2024-08-29
+DX_00000073,ENC_00000242,M54.5,Low back pain,True,2024-05-09
+DX_00000074,ENC_00000491,Z87.891,Personal history of nicotine dependence,True,2023-02-26
+DX_00000075,ENC_00000665,R07.9,"Chest pain, unspecified",True,2024-02-07
+DX_00000076,ENC_00000708,R07.9,"Chest pain, unspecified",True,2023-03-08
+DX_00000077,ENC_00000498,I25.10,Atherosclerotic heart disease of native coronary artery,True,2023-02-15
+DX_00000078,ENC_00000435,D64.9,"Anemia, unspecified",True,2024-08-28
+DX_00000079,ENC_00000781,I48.91,Unspecified atrial fibrillation,True,2024-10-11
+DX_00000080,ENC_00000484,R07.9,"Chest pain, unspecified",True,2024-01-04
+DX_00000081,ENC_00000447,M17.11,"Primary osteoarthritis, right knee",True,2024-08-27
+DX_00000082,ENC_00000384,I25.10,Atherosclerotic heart disease of native coronary artery,True,2023-08-20
+DX_00000083,ENC_00000510,L03.90,"Cellulitis, unspecified",True,2024-02-06
+DX_00000084,ENC_00000170,G47.33,Obstructive sleep apnea,True,2024-07-14
+DX_00000085,ENC_00000950,R10.9,Unspecified abdominal pain,True,2023-01-23
+DX_00000086,ENC_00000869,K58.9,Irritable bowel syndrome without diarrhea,True,2024-07-27
+DX_00000087,ENC_00000323,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",True,2023-09-24
+DX_00000088,ENC_00000848,G47.33,Obstructive sleep apnea,True,2023-04-28
+DX_00000089,ENC_00000474,D64.9,"Anemia, unspecified",True,2024-08-22
+DX_00000090,ENC_00000232,D64.9,"Anemia, unspecified",True,2024-08-23
+DX_00000091,ENC_00000696,I48.91,Unspecified atrial fibrillation,True,2023-02-24
+DX_00000092,ENC_00000359,M17.11,"Primary osteoarthritis, right knee",True,2023-06-02
+DX_00000093,ENC_00000275,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",True,2023-08-27
+DX_00000094,ENC_00000942,N39.0,"Urinary tract infection, site not specified",True,2023-09-22
+DX_00000095,ENC_00000911,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2023-09-25
+DX_00000096,ENC_00000032,J18.9,"Pneumonia, unspecified organism",True,2023-04-23
+DX_00000097,ENC_00000177,J18.9,"Pneumonia, unspecified organism",True,2023-06-15
+DX_00000098,ENC_00000917,I25.10,Atherosclerotic heart disease of native coronary artery,True,2024-10-29
+DX_00000099,ENC_00000065,Z87.891,Personal history of nicotine dependence,False,2023-01-08
+DX_00000100,ENC_00000710,J06.9,"Acute upper respiratory infection, unspecified",True,2024-12-14
+DX_00000101,ENC_00000027,J18.9,"Pneumonia, unspecified organism",True,2023-08-05
+DX_00000102,ENC_00000663,E11.9,Type 2 diabetes mellitus without complications,True,2024-03-06
+DX_00000103,ENC_00000815,F32.9,"Major depressive disorder, single episode, unspecified",True,2023-10-19
+DX_00000104,ENC_00000479,J20.9,"Acute bronchitis, unspecified",True,2023-02-19
+DX_00000105,ENC_00000268,R07.9,"Chest pain, unspecified",True,2023-04-17
+DX_00000106,ENC_00000597,G43.909,"Migraine, unspecified, not intractable",True,2023-01-09
+DX_00000107,ENC_00000066,E11.9,Type 2 diabetes mellitus without complications,True,2024-11-30
+DX_00000108,ENC_00000133,E78.5,"Dyslipidemia, unspecified",True,2024-03-31
+DX_00000109,ENC_00000905,I48.91,Unspecified atrial fibrillation,True,2023-11-19
+DX_00000110,ENC_00000916,J45.909,"Unspecified asthma, uncomplicated",True,2023-11-05
+DX_00000111,ENC_00000366,B34.9,"Viral infection, unspecified",True,2024-09-13
+DX_00000112,ENC_00000082,N39.0,"Urinary tract infection, site not specified",True,2023-05-25
+DX_00000113,ENC_00000893,L03.90,"Cellulitis, unspecified",True,2024-02-16
+DX_00000114,ENC_00000831,J20.9,"Acute bronchitis, unspecified",True,2023-04-24
+DX_00000115,ENC_00000982,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",True,2024-07-28
+DX_00000116,ENC_00000328,I10,Essential (primary) hypertension,True,2024-02-03
+DX_00000117,ENC_00000098,J20.9,"Acute bronchitis, unspecified",True,2023-10-02
+DX_00000118,ENC_00000585,M79.3,"Panniculitis, unspecified",True,2023-05-04
+DX_00000119,ENC_00000327,G47.33,Obstructive sleep apnea,True,2023-03-27
+DX_00000120,ENC_00000542,J18.9,"Pneumonia, unspecified organism",True,2024-08-04
+DX_00000121,ENC_00000125,M79.3,"Panniculitis, unspecified",True,2023-02-16
+DX_00000122,ENC_00000210,I25.10,Atherosclerotic heart disease of native coronary artery,False,2024-12-11
+DX_00000123,ENC_00000987,I50.9,"Heart failure, unspecified",True,2023-07-20
+DX_00000124,ENC_00000784,I48.91,Unspecified atrial fibrillation,True,2023-10-03
+DX_00000125,ENC_00000725,L03.90,"Cellulitis, unspecified",True,2024-07-02
+DX_00000126,ENC_00000133,Z87.891,Personal history of nicotine dependence,False,2024-12-15
+DX_00000127,ENC_00000503,N18.3,"Chronic kidney disease, stage 3",True,2023-05-10
+DX_00000128,ENC_00000157,R07.9,"Chest pain, unspecified",True,2024-03-23
+DX_00000129,ENC_00000559,N18.3,"Chronic kidney disease, stage 3",True,2024-01-24
+DX_00000130,ENC_00000869,L03.90,"Cellulitis, unspecified",False,2024-07-29
+DX_00000131,ENC_00000875,F32.9,"Major depressive disorder, single episode, unspecified",True,2023-09-20
+DX_00000132,ENC_00000382,M54.5,Low back pain,True,2024-09-23
+DX_00000133,ENC_00000022,E11.9,Type 2 diabetes mellitus without complications,True,2023-10-05
+DX_00000134,ENC_00000974,I48.91,Unspecified atrial fibrillation,True,2024-12-14
+DX_00000135,ENC_00000953,G47.33,Obstructive sleep apnea,True,2023-02-15
+DX_00000136,ENC_00000595,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2023-06-17
+DX_00000137,ENC_00000419,F32.9,"Major depressive disorder, single episode, unspecified",True,2024-03-20
+DX_00000138,ENC_00000472,J18.9,"Pneumonia, unspecified organism",True,2024-09-13
+DX_00000139,ENC_00000234,D64.9,"Anemia, unspecified",True,2023-02-15
+DX_00000140,ENC_00000572,E78.5,"Dyslipidemia, unspecified",True,2024-12-24
+DX_00000141,ENC_00000454,N39.0,"Urinary tract infection, site not specified",True,2024-06-23
+DX_00000142,ENC_00000700,E11.9,Type 2 diabetes mellitus without complications,True,2023-03-28
+DX_00000143,ENC_00000570,I50.9,"Heart failure, unspecified",True,2024-01-20
+DX_00000144,ENC_00000771,E11.9,Type 2 diabetes mellitus without complications,True,2024-10-30
+DX_00000145,ENC_00000162,J06.9,"Acute upper respiratory infection, unspecified",True,2023-09-22
+DX_00000146,ENC_00000301,N39.0,"Urinary tract infection, site not specified",False,2023-01-22
+DX_00000147,ENC_00000306,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",True,2024-12-03
+DX_00000148,ENC_00000002,F32.9,"Major depressive disorder, single episode, unspecified",True,2024-03-25
+DX_00000149,ENC_00000271,E11.9,Type 2 diabetes mellitus without complications,True,2023-08-20
+DX_00000150,ENC_00000421,R10.9,Unspecified abdominal pain,True,2023-07-05
+DX_00000151,ENC_00000143,E11.9,Type 2 diabetes mellitus without complications,True,2023-11-22
+DX_00000152,ENC_00000700,I25.10,Atherosclerotic heart disease of native coronary artery,False,2023-07-02
+DX_00000153,ENC_00000864,R07.9,"Chest pain, unspecified",True,2024-02-01
+DX_00000154,ENC_00000853,S72.001A,"Fracture of unspecified part of neck of right femur, initial",True,2024-04-25
+DX_00000155,ENC_00000960,I25.10,Atherosclerotic heart disease of native coronary artery,False,2024-02-07
+DX_00000156,ENC_00000977,J06.9,"Acute upper respiratory infection, unspecified",True,2024-04-07
+DX_00000157,ENC_00000994,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2024-02-21
+DX_00000158,ENC_00000736,G47.33,Obstructive sleep apnea,True,2023-07-21
+DX_00000159,ENC_00000879,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2023-03-06
+DX_00000160,ENC_00000692,N18.3,"Chronic kidney disease, stage 3",True,2024-07-08
+DX_00000161,ENC_00000535,I10,Essential (primary) hypertension,True,2023-01-17
+DX_00000162,ENC_00000867,D64.9,"Anemia, unspecified",True,2023-07-02
+DX_00000163,ENC_00000037,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",True,2024-01-26
+DX_00000164,ENC_00000107,N18.3,"Chronic kidney disease, stage 3",True,2023-02-13
+DX_00000165,ENC_00000297,M79.3,"Panniculitis, unspecified",True,2024-11-30
+DX_00000166,ENC_00000741,E03.9,"Hypothyroidism, unspecified",True,2024-04-26
+DX_00000167,ENC_00000825,M79.3,"Panniculitis, unspecified",True,2023-09-20
+DX_00000168,ENC_00000097,M54.5,Low back pain,True,2023-06-23
+DX_00000169,ENC_00000281,M54.5,Low back pain,True,2024-03-16
+DX_00000170,ENC_00000110,L03.90,"Cellulitis, unspecified",True,2024-07-19
+DX_00000171,ENC_00000549,F32.9,"Major depressive disorder, single episode, unspecified",True,2023-08-08
+DX_00000172,ENC_00000552,Z87.891,Personal history of nicotine dependence,True,2024-07-11
+DX_00000173,ENC_00000597,R10.9,Unspecified abdominal pain,False,2024-01-29
+DX_00000174,ENC_00000814,J06.9,"Acute upper respiratory infection, unspecified",True,2023-07-14
+DX_00000175,ENC_00000188,S72.001A,"Fracture of unspecified part of neck of right femur, initial",True,2024-02-13
+DX_00000176,ENC_00000752,M17.11,"Primary osteoarthritis, right knee",True,2024-04-15
+DX_00000177,ENC_00000870,N18.3,"Chronic kidney disease, stage 3",True,2023-12-13
+DX_00000178,ENC_00000488,I50.9,"Heart failure, unspecified",True,2024-04-06
+DX_00000179,ENC_00000354,E11.9,Type 2 diabetes mellitus without complications,True,2023-03-02
+DX_00000180,ENC_00000019,J18.9,"Pneumonia, unspecified organism",True,2023-06-15
+DX_00000181,ENC_00000859,J45.909,"Unspecified asthma, uncomplicated",True,2024-11-02
+DX_00000182,ENC_00000393,E11.9,Type 2 diabetes mellitus without complications,True,2023-05-31
+DX_00000183,ENC_00000837,M17.11,"Primary osteoarthritis, right knee",True,2023-04-21
+DX_00000184,ENC_00000261,M17.11,"Primary osteoarthritis, right knee",True,2024-05-02
+DX_00000185,ENC_00000985,M54.5,Low back pain,True,2024-07-02
+DX_00000186,ENC_00000410,M17.11,"Primary osteoarthritis, right knee",True,2023-01-03
+DX_00000187,ENC_00000403,I25.10,Atherosclerotic heart disease of native coronary artery,True,2024-04-27
+DX_00000188,ENC_00000670,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",True,2023-01-13
+DX_00000189,ENC_00000484,I48.91,Unspecified atrial fibrillation,False,2023-06-11
+DX_00000190,ENC_00000304,M54.5,Low back pain,True,2023-12-10
+DX_00000191,ENC_00000624,D64.9,"Anemia, unspecified",False,2024-03-24
+DX_00000192,ENC_00000656,E11.9,Type 2 diabetes mellitus without complications,True,2023-11-28
+DX_00000193,ENC_00000768,D64.9,"Anemia, unspecified",True,2023-09-21
+DX_00000194,ENC_00000967,S72.001A,"Fracture of unspecified part of neck of right femur, initial",True,2023-03-24
+DX_00000195,ENC_00000018,J45.909,"Unspecified asthma, uncomplicated",True,2023-11-30
+DX_00000196,ENC_00000184,F32.9,"Major depressive disorder, single episode, unspecified",True,2024-01-15
+DX_00000197,ENC_00000405,J45.909,"Unspecified asthma, uncomplicated",True,2023-08-07
+DX_00000198,ENC_00000799,Z87.891,Personal history of nicotine dependence,True,2024-10-19
+DX_00000199,ENC_00000897,E11.9,Type 2 diabetes mellitus without complications,True,2024-03-29
+DX_00000200,ENC_00000131,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2024-11-03
+DX_00000201,ENC_00000479,R10.9,Unspecified abdominal pain,False,2023-03-30
+DX_00000202,ENC_00000793,I48.91,Unspecified atrial fibrillation,True,2023-11-29
+DX_00000203,ENC_00000757,D64.9,"Anemia, unspecified",True,2023-11-06
+DX_00000204,ENC_00000008,B34.9,"Viral infection, unspecified",True,2024-12-27
+DX_00000205,ENC_00000705,E11.9,Type 2 diabetes mellitus without complications,True,2024-02-24
+DX_00000206,ENC_00000318,I10,Essential (primary) hypertension,True,2024-08-31
+DX_00000207,ENC_00000391,K58.9,Irritable bowel syndrome without diarrhea,True,2024-12-25
+DX_00000208,ENC_00000519,K58.9,Irritable bowel syndrome without diarrhea,True,2023-12-20
+DX_00000209,ENC_00000136,I25.10,Atherosclerotic heart disease of native coronary artery,True,2023-04-10
+DX_00000210,ENC_00000531,G43.909,"Migraine, unspecified, not intractable",True,2023-05-25
+DX_00000211,ENC_00000913,N39.0,"Urinary tract infection, site not specified",True,2023-01-10
+DX_00000212,ENC_00000651,E11.9,Type 2 diabetes mellitus without complications,True,2023-02-13
+DX_00000213,ENC_00000367,I48.91,Unspecified atrial fibrillation,True,2024-01-21
+DX_00000214,ENC_00000489,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2024-05-09
+DX_00000215,ENC_00000689,L03.90,"Cellulitis, unspecified",True,2024-05-07
+DX_00000216,ENC_00000011,M54.5,Low back pain,True,2023-06-18
+DX_00000217,ENC_00000998,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2024-10-03
+DX_00000218,ENC_00000553,F32.9,"Major depressive disorder, single episode, unspecified",False,2024-06-14
+DX_00000219,ENC_00000446,J18.9,"Pneumonia, unspecified organism",True,2023-12-02
+DX_00000220,ENC_00000114,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2024-05-27
+DX_00000221,ENC_00000692,J18.9,"Pneumonia, unspecified organism",False,2023-05-10
+DX_00000222,ENC_00000706,B34.9,"Viral infection, unspecified",True,2024-06-22
+DX_00000223,ENC_00000196,F32.9,"Major depressive disorder, single episode, unspecified",True,2024-05-28
+DX_00000224,ENC_00000860,J06.9,"Acute upper respiratory infection, unspecified",True,2023-09-07
+DX_00000225,ENC_00000737,S72.001A,"Fracture of unspecified part of neck of right femur, initial",True,2023-05-18
+DX_00000226,ENC_00000843,M54.5,Low back pain,True,2023-10-02
+DX_00000227,ENC_00000323,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,False,2024-04-08
+DX_00000228,ENC_00000936,E78.5,"Dyslipidemia, unspecified",True,2023-05-21
+DX_00000229,ENC_00000773,E11.9,Type 2 diabetes mellitus without complications,True,2023-09-13
+DX_00000230,ENC_00000512,S72.001A,"Fracture of unspecified part of neck of right femur, initial",True,2024-03-31
+DX_00000231,ENC_00000628,I25.10,Atherosclerotic heart disease of native coronary artery,True,2024-03-09
+DX_00000232,ENC_00000981,N39.0,"Urinary tract infection, site not specified",True,2024-08-29
+DX_00000233,ENC_00000662,J45.909,"Unspecified asthma, uncomplicated",True,2023-06-22
+DX_00000234,ENC_00000630,D64.9,"Anemia, unspecified",True,2024-04-17
+DX_00000235,ENC_00000165,E78.5,"Dyslipidemia, unspecified",True,2024-02-27
+DX_00000236,ENC_00000252,E11.9,Type 2 diabetes mellitus without complications,True,2024-03-14
+DX_00000237,ENC_00000779,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2023-02-26
+DX_00000238,ENC_00000044,F32.9,"Major depressive disorder, single episode, unspecified",True,2024-05-12
+DX_00000239,ENC_00000470,M17.11,"Primary osteoarthritis, right knee",True,2024-09-05
+DX_00000240,ENC_00000489,I10,Essential (primary) hypertension,False,2023-06-18
+DX_00000241,ENC_00000181,Z87.891,Personal history of nicotine dependence,True,2024-08-04
+DX_00000242,ENC_00000077,F32.9,"Major depressive disorder, single episode, unspecified",True,2024-07-14
+DX_00000243,ENC_00000374,J06.9,"Acute upper respiratory infection, unspecified",True,2024-03-03
+DX_00000244,ENC_00000628,J45.909,"Unspecified asthma, uncomplicated",False,2024-02-23
+DX_00000245,ENC_00000957,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2023-12-13
+DX_00000246,ENC_00000067,B34.9,"Viral infection, unspecified",True,2024-05-31
+DX_00000247,ENC_00000525,J06.9,"Acute upper respiratory infection, unspecified",True,2024-03-30
+DX_00000248,ENC_00000092,N18.3,"Chronic kidney disease, stage 3",True,2024-12-14
+DX_00000249,ENC_00000758,J06.9,"Acute upper respiratory infection, unspecified",True,2023-07-21
+DX_00000250,ENC_00000779,R07.9,"Chest pain, unspecified",False,2023-06-28
+DX_00000251,ENC_00000651,I50.9,"Heart failure, unspecified",False,2023-02-26
+DX_00000252,ENC_00000853,E78.5,"Dyslipidemia, unspecified",False,2024-11-28
+DX_00000253,ENC_00000244,I10,Essential (primary) hypertension,True,2024-08-26
+DX_00000254,ENC_00000341,E11.9,Type 2 diabetes mellitus without complications,True,2024-05-15
+DX_00000255,ENC_00000903,E78.5,"Dyslipidemia, unspecified",True,2023-04-22
+DX_00000256,ENC_00000785,G43.909,"Migraine, unspecified, not intractable",True,2023-05-28
+DX_00000257,ENC_00000304,F32.9,"Major depressive disorder, single episode, unspecified",False,2024-12-15
+DX_00000258,ENC_00000398,Z87.891,Personal history of nicotine dependence,True,2024-01-13
+DX_00000259,ENC_00000703,I25.10,Atherosclerotic heart disease of native coronary artery,True,2023-12-14
+DX_00000260,ENC_00000448,Z87.891,Personal history of nicotine dependence,True,2023-12-24
+DX_00000261,ENC_00000097,M54.5,Low back pain,False,2023-02-25
+DX_00000262,ENC_00000331,M17.11,"Primary osteoarthritis, right knee",False,2023-11-12
+DX_00000263,ENC_00000205,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",True,2023-07-04
+DX_00000264,ENC_00000449,R07.9,"Chest pain, unspecified",True,2023-02-23
+DX_00000265,ENC_00000418,M17.11,"Primary osteoarthritis, right knee",True,2023-02-06
+DX_00000266,ENC_00000649,R10.9,Unspecified abdominal pain,True,2024-12-23
+DX_00000267,ENC_00000077,J06.9,"Acute upper respiratory infection, unspecified",False,2023-09-27
+DX_00000268,ENC_00000896,M54.5,Low back pain,True,2024-05-22
+DX_00000269,ENC_00000549,N39.0,"Urinary tract infection, site not specified",False,2023-08-16
+DX_00000270,ENC_00000798,K58.9,Irritable bowel syndrome without diarrhea,True,2024-03-03
+DX_00000271,ENC_00000425,M54.5,Low back pain,True,2024-12-23
+DX_00000272,ENC_00000429,F32.9,"Major depressive disorder, single episode, unspecified",True,2023-01-01
+DX_00000273,ENC_00000485,E03.9,"Hypothyroidism, unspecified",True,2023-01-23
+DX_00000274,ENC_00000815,J06.9,"Acute upper respiratory infection, unspecified",False,2024-05-17
+DX_00000275,ENC_00000135,E78.5,"Dyslipidemia, unspecified",False,2024-03-23
+DX_00000276,ENC_00000654,I10,Essential (primary) hypertension,True,2024-05-10
+DX_00000277,ENC_00000254,E11.9,Type 2 diabetes mellitus without complications,True,2024-02-29
+DX_00000278,ENC_00000560,J20.9,"Acute bronchitis, unspecified",True,2024-11-30
+DX_00000279,ENC_00000255,E11.9,Type 2 diabetes mellitus without complications,True,2023-01-18
+DX_00000280,ENC_00000646,I25.10,Atherosclerotic heart disease of native coronary artery,False,2024-03-20
+DX_00000281,ENC_00000802,M17.11,"Primary osteoarthritis, right knee",True,2024-07-14
+DX_00000282,ENC_00000720,E78.5,"Dyslipidemia, unspecified",True,2024-07-12
+DX_00000283,ENC_00000499,D64.9,"Anemia, unspecified",True,2024-09-18
+DX_00000284,ENC_00000613,J18.9,"Pneumonia, unspecified organism",True,2023-02-08
+DX_00000285,ENC_00000484,R07.9,"Chest pain, unspecified",False,2024-12-29
+DX_00000286,ENC_00000046,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",True,2023-07-29
+DX_00000287,ENC_00000443,K58.9,Irritable bowel syndrome without diarrhea,True,2023-07-30
+DX_00000288,ENC_00000582,D64.9,"Anemia, unspecified",True,2024-07-18
+DX_00000289,ENC_00000648,J20.9,"Acute bronchitis, unspecified",True,2023-10-08
+DX_00000290,ENC_00000792,M79.3,"Panniculitis, unspecified",True,2023-05-13
+DX_00000291,ENC_00000579,E11.9,Type 2 diabetes mellitus without complications,True,2024-03-24
+DX_00000292,ENC_00000004,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2023-09-21
+DX_00000293,ENC_00000736,K21.0,Gastro-esophageal reflux disease with esophagitis,False,2023-04-21
+DX_00000294,ENC_00000001,J45.909,"Unspecified asthma, uncomplicated",True,2024-07-08
+DX_00000295,ENC_00000290,E11.9,Type 2 diabetes mellitus without complications,True,2023-08-26
+DX_00000296,ENC_00000109,E11.9,Type 2 diabetes mellitus without complications,True,2024-04-01
+DX_00000297,ENC_00000777,E78.5,"Dyslipidemia, unspecified",True,2024-05-30
+DX_00000298,ENC_00000575,M54.5,Low back pain,True,2023-06-22
+DX_00000299,ENC_00000460,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",True,2023-07-12
+DX_00000300,ENC_00000266,Z87.891,Personal history of nicotine dependence,True,2024-05-29
+DX_00000301,ENC_00000138,R07.9,"Chest pain, unspecified",False,2024-07-21
+DX_00000302,ENC_00000434,G47.33,Obstructive sleep apnea,True,2024-02-13
+DX_00000303,ENC_00000044,E03.9,"Hypothyroidism, unspecified",False,2024-11-18
+DX_00000304,ENC_00000886,R10.9,Unspecified abdominal pain,True,2024-09-19
+DX_00000305,ENC_00000510,Z87.891,Personal history of nicotine dependence,False,2023-03-25
+DX_00000306,ENC_00000944,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2024-11-01
+DX_00000307,ENC_00000983,R10.9,Unspecified abdominal pain,True,2023-03-21
+DX_00000308,ENC_00000262,E78.5,"Dyslipidemia, unspecified",True,2024-07-31
+DX_00000309,ENC_00000728,M54.5,Low back pain,True,2023-07-28
+DX_00000310,ENC_00000633,I10,Essential (primary) hypertension,True,2024-06-05
+DX_00000311,ENC_00000152,D64.9,"Anemia, unspecified",True,2023-07-18
+DX_00000312,ENC_00000213,K58.9,Irritable bowel syndrome without diarrhea,False,2024-07-24
+DX_00000313,ENC_00000234,E03.9,"Hypothyroidism, unspecified",False,2023-08-22
+DX_00000314,ENC_00000863,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2023-09-01
+DX_00000315,ENC_00000623,J18.9,"Pneumonia, unspecified organism",True,2024-01-28
+DX_00000316,ENC_00000954,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2024-07-19
+DX_00000317,ENC_00000361,I50.9,"Heart failure, unspecified",True,2024-03-21
+DX_00000318,ENC_00000320,L03.90,"Cellulitis, unspecified",True,2024-01-28
+DX_00000319,ENC_00000222,N39.0,"Urinary tract infection, site not specified",True,2023-01-09
+DX_00000320,ENC_00000952,D64.9,"Anemia, unspecified",True,2024-09-04
+DX_00000321,ENC_00000738,G43.909,"Migraine, unspecified, not intractable",True,2024-12-15
+DX_00000322,ENC_00000210,E03.9,"Hypothyroidism, unspecified",False,2023-06-02
+DX_00000323,ENC_00000396,L03.90,"Cellulitis, unspecified",True,2023-04-20
+DX_00000324,ENC_00000931,G43.909,"Migraine, unspecified, not intractable",True,2023-09-23
+DX_00000325,ENC_00000583,L03.90,"Cellulitis, unspecified",True,2024-01-08
+DX_00000326,ENC_00000489,K58.9,Irritable bowel syndrome without diarrhea,False,2023-06-01
+DX_00000327,ENC_00000872,M54.5,Low back pain,True,2024-08-17
+DX_00000328,ENC_00000601,E03.9,"Hypothyroidism, unspecified",False,2024-02-19
+DX_00000329,ENC_00000774,M54.5,Low back pain,True,2024-10-07
+DX_00000330,ENC_00000961,I25.10,Atherosclerotic heart disease of native coronary artery,True,2023-11-22
+DX_00000331,ENC_00000878,J06.9,"Acute upper respiratory infection, unspecified",True,2024-11-02
+DX_00000332,ENC_00000464,K58.9,Irritable bowel syndrome without diarrhea,True,2024-07-04
+DX_00000333,ENC_00000700,I48.91,Unspecified atrial fibrillation,False,2023-06-25
+DX_00000334,ENC_00000624,N39.0,"Urinary tract infection, site not specified",False,2024-06-08
+DX_00000335,ENC_00000452,K58.9,Irritable bowel syndrome without diarrhea,True,2023-11-11
+DX_00000336,ENC_00000413,D64.9,"Anemia, unspecified",True,2023-03-08
+DX_00000337,ENC_00000934,Z87.891,Personal history of nicotine dependence,True,2024-07-06
+DX_00000338,ENC_00000751,J06.9,"Acute upper respiratory infection, unspecified",True,2023-07-03
+DX_00000339,ENC_00000476,I25.10,Atherosclerotic heart disease of native coronary artery,True,2023-02-04
+DX_00000340,ENC_00000256,N18.3,"Chronic kidney disease, stage 3",True,2024-05-19
+DX_00000341,ENC_00000150,J20.9,"Acute bronchitis, unspecified",False,2023-03-17
+DX_00000342,ENC_00000127,L03.90,"Cellulitis, unspecified",True,2024-04-16
+DX_00000343,ENC_00000392,R07.9,"Chest pain, unspecified",True,2024-08-04
+DX_00000344,ENC_00000831,B34.9,"Viral infection, unspecified",False,2024-06-06
+DX_00000345,ENC_00000480,D64.9,"Anemia, unspecified",True,2023-10-10
+DX_00000346,ENC_00000993,I48.91,Unspecified atrial fibrillation,True,2024-06-19
+DX_00000347,ENC_00000397,S72.001A,"Fracture of unspecified part of neck of right femur, initial",True,2023-10-01
+DX_00000348,ENC_00000923,G47.33,Obstructive sleep apnea,True,2024-06-22
+DX_00000349,ENC_00000402,J18.9,"Pneumonia, unspecified organism",True,2023-02-23
+DX_00000350,ENC_00000274,E78.5,"Dyslipidemia, unspecified",True,2023-02-24
+DX_00000351,ENC_00000845,N18.3,"Chronic kidney disease, stage 3",True,2023-10-04
+DX_00000352,ENC_00000982,S72.001A,"Fracture of unspecified part of neck of right femur, initial",False,2024-03-18
+DX_00000353,ENC_00000958,I48.91,Unspecified atrial fibrillation,True,2024-02-22
+DX_00000354,ENC_00000910,E78.5,"Dyslipidemia, unspecified",True,2024-09-23
+DX_00000355,ENC_00000139,M79.3,"Panniculitis, unspecified",True,2023-08-13
+DX_00000356,ENC_00000103,I50.9,"Heart failure, unspecified",True,2024-07-23
+DX_00000357,ENC_00000242,J06.9,"Acute upper respiratory infection, unspecified",False,2023-09-12
+DX_00000358,ENC_00000117,J20.9,"Acute bronchitis, unspecified",True,2023-06-25
+DX_00000359,ENC_00000214,Z87.891,Personal history of nicotine dependence,True,2024-07-19
+DX_00000360,ENC_00000484,M79.3,"Panniculitis, unspecified",False,2023-05-26
+DX_00000361,ENC_00000529,J20.9,"Acute bronchitis, unspecified",True,2024-10-25
+DX_00000362,ENC_00000691,J06.9,"Acute upper respiratory infection, unspecified",True,2024-01-20
+DX_00000363,ENC_00000224,B34.9,"Viral infection, unspecified",True,2023-09-19
+DX_00000364,ENC_00000270,I10,Essential (primary) hypertension,True,2024-06-14
+DX_00000365,ENC_00000825,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",False,2024-01-06
+DX_00000366,ENC_00000861,Z87.891,Personal history of nicotine dependence,True,2024-11-13
+DX_00000367,ENC_00000134,M54.5,Low back pain,True,2023-07-16
+DX_00000368,ENC_00000114,J45.909,"Unspecified asthma, uncomplicated",False,2024-08-07
+DX_00000369,ENC_00000441,I25.10,Atherosclerotic heart disease of native coronary artery,True,2024-08-19
+DX_00000370,ENC_00000644,F32.9,"Major depressive disorder, single episode, unspecified",True,2023-10-11
+DX_00000371,ENC_00000651,I25.10,Atherosclerotic heart disease of native coronary artery,False,2023-10-29
+DX_00000372,ENC_00000365,N18.3,"Chronic kidney disease, stage 3",True,2023-05-12
+DX_00000373,ENC_00000232,I10,Essential (primary) hypertension,False,2023-04-30
+DX_00000374,ENC_00000458,J45.909,"Unspecified asthma, uncomplicated",True,2024-12-28
+DX_00000375,ENC_00000375,J06.9,"Acute upper respiratory infection, unspecified",True,2023-05-16
+DX_00000376,ENC_00000604,G47.33,Obstructive sleep apnea,True,2024-09-19
+DX_00000377,ENC_00000779,R10.9,Unspecified abdominal pain,False,2024-07-26
+DX_00000378,ENC_00000611,I10,Essential (primary) hypertension,True,2024-06-12
+DX_00000379,ENC_00000207,N18.3,"Chronic kidney disease, stage 3",True,2023-02-03
+DX_00000380,ENC_00000520,B34.9,"Viral infection, unspecified",True,2024-06-15
+DX_00000381,ENC_00000468,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",True,2023-07-27
+DX_00000382,ENC_00000882,N18.3,"Chronic kidney disease, stage 3",True,2024-11-04
+DX_00000383,ENC_00000443,B34.9,"Viral infection, unspecified",False,2023-10-26
+DX_00000384,ENC_00000917,J18.9,"Pneumonia, unspecified organism",False,2024-06-05
+DX_00000385,ENC_00000321,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2023-04-04
+DX_00000386,ENC_00000093,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2024-02-18
+DX_00000387,ENC_00000408,R07.9,"Chest pain, unspecified",True,2024-01-06
+DX_00000388,ENC_00000158,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2024-02-13
+DX_00000389,ENC_00000872,L03.90,"Cellulitis, unspecified",False,2024-01-18
+DX_00000390,ENC_00000099,R07.9,"Chest pain, unspecified",True,2024-03-16
+DX_00000391,ENC_00000225,M79.3,"Panniculitis, unspecified",True,2024-03-22
+DX_00000392,ENC_00000852,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2024-09-10
+DX_00000393,ENC_00000441,I25.10,Atherosclerotic heart disease of native coronary artery,False,2024-09-08
+DX_00000394,ENC_00000720,F32.9,"Major depressive disorder, single episode, unspecified",False,2023-03-12
+DX_00000395,ENC_00000585,M54.5,Low back pain,False,2023-03-25
+DX_00000396,ENC_00000991,J20.9,"Acute bronchitis, unspecified",True,2023-07-28
+DX_00000397,ENC_00000401,R10.9,Unspecified abdominal pain,True,2023-09-16
+DX_00000398,ENC_00000571,L03.90,"Cellulitis, unspecified",True,2023-08-27
+DX_00000399,ENC_00000799,J45.909,"Unspecified asthma, uncomplicated",False,2023-10-29
+DX_00000400,ENC_00000064,G43.909,"Migraine, unspecified, not intractable",True,2023-08-20
+DX_00000401,ENC_00000768,I10,Essential (primary) hypertension,False,2023-10-09
+DX_00000402,ENC_00000560,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,False,2024-01-29
+DX_00000403,ENC_00000279,J06.9,"Acute upper respiratory infection, unspecified",True,2024-02-22
+DX_00000404,ENC_00000710,E78.5,"Dyslipidemia, unspecified",False,2023-07-25
+DX_00000405,ENC_00000670,E78.5,"Dyslipidemia, unspecified",False,2023-09-21
+DX_00000406,ENC_00000823,E11.9,Type 2 diabetes mellitus without complications,True,2023-11-07
+DX_00000407,ENC_00000519,N39.0,"Urinary tract infection, site not specified",False,2024-11-27
+DX_00000408,ENC_00000248,Z87.891,Personal history of nicotine dependence,True,2024-09-17
+DX_00000409,ENC_00000368,E11.9,Type 2 diabetes mellitus without complications,True,2023-03-20
+DX_00000410,ENC_00000744,N39.0,"Urinary tract infection, site not specified",False,2023-12-08
+DX_00000411,ENC_00000618,R10.9,Unspecified abdominal pain,True,2024-07-15
+DX_00000412,ENC_00000971,R10.9,Unspecified abdominal pain,True,2023-04-05
+DX_00000413,ENC_00000098,I10,Essential (primary) hypertension,False,2023-12-17
+DX_00000414,ENC_00000268,N39.0,"Urinary tract infection, site not specified",False,2023-03-03
+DX_00000415,ENC_00000060,M17.11,"Primary osteoarthritis, right knee",True,2023-05-22
+DX_00000416,ENC_00000500,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,False,2023-04-21
+DX_00000417,ENC_00000308,E78.5,"Dyslipidemia, unspecified",True,2024-09-07
+DX_00000418,ENC_00000493,M79.3,"Panniculitis, unspecified",True,2024-06-10
+DX_00000419,ENC_00000411,N18.3,"Chronic kidney disease, stage 3",True,2024-11-01
+DX_00000420,ENC_00000140,R07.9,"Chest pain, unspecified",True,2023-06-06
+DX_00000421,ENC_00000909,I48.91,Unspecified atrial fibrillation,True,2024-06-22
+DX_00000422,ENC_00000328,F32.9,"Major depressive disorder, single episode, unspecified",False,2024-08-19
+DX_00000423,ENC_00000464,J20.9,"Acute bronchitis, unspecified",False,2023-01-09
+DX_00000424,ENC_00000702,R10.9,Unspecified abdominal pain,True,2023-10-03
+DX_00000425,ENC_00000637,F32.9,"Major depressive disorder, single episode, unspecified",True,2023-08-15
+DX_00000426,ENC_00000925,I10,Essential (primary) hypertension,True,2023-07-05
+DX_00000427,ENC_00000163,I10,Essential (primary) hypertension,True,2024-08-13
+DX_00000428,ENC_00000060,B34.9,"Viral infection, unspecified",False,2023-08-04
+DX_00000429,ENC_00000925,G47.33,Obstructive sleep apnea,False,2024-03-08
+DX_00000430,ENC_00000031,I48.91,Unspecified atrial fibrillation,True,2024-07-22
+DX_00000431,ENC_00000333,J45.909,"Unspecified asthma, uncomplicated",False,2024-10-17
+DX_00000432,ENC_00000076,R10.9,Unspecified abdominal pain,True,2023-12-22
+DX_00000433,ENC_00000755,I50.9,"Heart failure, unspecified",False,2024-01-27
+DX_00000434,ENC_00000317,E03.9,"Hypothyroidism, unspecified",True,2024-08-01
+DX_00000435,ENC_00000770,S72.001A,"Fracture of unspecified part of neck of right femur, initial",True,2023-10-02
+DX_00000436,ENC_00000417,N39.0,"Urinary tract infection, site not specified",True,2024-05-08
+DX_00000437,ENC_00000968,D64.9,"Anemia, unspecified",True,2024-09-08
+DX_00000438,ENC_00000190,J45.909,"Unspecified asthma, uncomplicated",True,2024-03-26
+DX_00000439,ENC_00000489,J18.9,"Pneumonia, unspecified organism",False,2024-02-24
+DX_00000440,ENC_00000889,G47.33,Obstructive sleep apnea,True,2024-11-30
+DX_00000441,ENC_00000315,I25.10,Atherosclerotic heart disease of native coronary artery,True,2023-06-13
+DX_00000442,ENC_00000296,K58.9,Irritable bowel syndrome without diarrhea,True,2024-07-16
+DX_00000443,ENC_00000501,J20.9,"Acute bronchitis, unspecified",False,2024-09-29
+DX_00000444,ENC_00000177,J18.9,"Pneumonia, unspecified organism",False,2024-08-14
+DX_00000445,ENC_00000800,I25.10,Atherosclerotic heart disease of native coronary artery,True,2023-07-02
+DX_00000446,ENC_00000806,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2023-11-06
+DX_00000447,ENC_00000860,I48.91,Unspecified atrial fibrillation,False,2023-01-17
+DX_00000448,ENC_00000719,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2024-03-21
+DX_00000449,ENC_00000215,J45.909,"Unspecified asthma, uncomplicated",True,2023-06-19
+DX_00000450,ENC_00000856,B34.9,"Viral infection, unspecified",True,2023-10-07
+DX_00000451,ENC_00000653,J20.9,"Acute bronchitis, unspecified",True,2023-12-06
+DX_00000452,ENC_00000597,M17.11,"Primary osteoarthritis, right knee",False,2024-12-26
+DX_00000453,ENC_00000694,G47.33,Obstructive sleep apnea,False,2024-12-10
+DX_00000454,ENC_00000332,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2024-06-02
+DX_00000455,ENC_00000128,I48.91,Unspecified atrial fibrillation,True,2023-01-11
+DX_00000456,ENC_00000269,R10.9,Unspecified abdominal pain,True,2024-06-07
+DX_00000457,ENC_00000551,E11.9,Type 2 diabetes mellitus without complications,True,2024-09-13
+DX_00000458,ENC_00000535,J45.909,"Unspecified asthma, uncomplicated",False,2023-05-13
+DX_00000459,ENC_00000754,E11.9,Type 2 diabetes mellitus without complications,False,2024-10-01
+DX_00000460,ENC_00000366,Z87.891,Personal history of nicotine dependence,False,2023-05-28
+DX_00000461,ENC_00000619,B34.9,"Viral infection, unspecified",True,2024-07-19
+DX_00000462,ENC_00000348,R07.9,"Chest pain, unspecified",True,2023-03-20
+DX_00000463,ENC_00000142,N18.3,"Chronic kidney disease, stage 3",True,2023-12-12
+DX_00000464,ENC_00000145,M79.3,"Panniculitis, unspecified",True,2024-08-31
+DX_00000465,ENC_00000792,L03.90,"Cellulitis, unspecified",False,2023-09-06
+DX_00000466,ENC_00000245,N39.0,"Urinary tract infection, site not specified",True,2024-09-30
+DX_00000467,ENC_00000442,L03.90,"Cellulitis, unspecified",True,2024-06-25
+DX_00000468,ENC_00000703,M79.3,"Panniculitis, unspecified",False,2023-01-24
+DX_00000469,ENC_00000290,E03.9,"Hypothyroidism, unspecified",False,2024-04-15
+DX_00000470,ENC_00000691,I10,Essential (primary) hypertension,False,2023-07-20
+DX_00000471,ENC_00000112,M79.3,"Panniculitis, unspecified",False,2023-05-11
+DX_00000472,ENC_00000214,K58.9,Irritable bowel syndrome without diarrhea,False,2024-09-25
+DX_00000473,ENC_00000650,J06.9,"Acute upper respiratory infection, unspecified",True,2023-12-22
+DX_00000474,ENC_00000886,M79.3,"Panniculitis, unspecified",False,2023-05-30
+DX_00000475,ENC_00000200,M17.11,"Primary osteoarthritis, right knee",True,2024-06-09
+DX_00000476,ENC_00000405,M79.3,"Panniculitis, unspecified",False,2023-10-31
+DX_00000477,ENC_00000421,M17.11,"Primary osteoarthritis, right knee",False,2024-06-24
+DX_00000478,ENC_00000007,M54.5,Low back pain,True,2023-02-19
+DX_00000479,ENC_00000858,M17.11,"Primary osteoarthritis, right knee",True,2024-04-08
+DX_00000480,ENC_00000525,K58.9,Irritable bowel syndrome without diarrhea,False,2023-08-28
+DX_00000481,ENC_00000592,I50.9,"Heart failure, unspecified",False,2024-04-26
+DX_00000482,ENC_00000286,I25.10,Atherosclerotic heart disease of native coronary artery,False,2024-03-30
+DX_00000483,ENC_00000671,M17.11,"Primary osteoarthritis, right knee",True,2023-10-10
+DX_00000484,ENC_00000389,I50.9,"Heart failure, unspecified",True,2023-12-01
+DX_00000485,ENC_00000416,M54.5,Low back pain,True,2023-12-18
+DX_00000486,ENC_00000784,M54.5,Low back pain,False,2024-10-29
+DX_00000487,ENC_00000713,D64.9,"Anemia, unspecified",True,2024-10-10
+DX_00000488,ENC_00000150,E78.5,"Dyslipidemia, unspecified",False,2023-11-23
+DX_00000489,ENC_00000960,E78.5,"Dyslipidemia, unspecified",False,2023-12-02
+DX_00000490,ENC_00000428,J20.9,"Acute bronchitis, unspecified",True,2024-10-27
+DX_00000491,ENC_00000808,Z87.891,Personal history of nicotine dependence,False,2023-03-22
+DX_00000492,ENC_00000293,J20.9,"Acute bronchitis, unspecified",True,2023-03-28
+DX_00000493,ENC_00000334,E03.9,"Hypothyroidism, unspecified",True,2023-09-15
+DX_00000494,ENC_00000272,S72.001A,"Fracture of unspecified part of neck of right femur, initial",True,2023-07-04
+DX_00000495,ENC_00000043,E03.9,"Hypothyroidism, unspecified",True,2024-11-22
+DX_00000496,ENC_00000468,J18.9,"Pneumonia, unspecified organism",False,2024-11-28
+DX_00000497,ENC_00000319,I48.91,Unspecified atrial fibrillation,True,2023-05-03
+DX_00000498,ENC_00000492,Z87.891,Personal history of nicotine dependence,True,2023-04-06
+DX_00000499,ENC_00000527,M54.5,Low back pain,False,2024-08-27
+DX_00000500,ENC_00000760,D64.9,"Anemia, unspecified",True,2024-05-29
+DX_00000501,ENC_00000172,I50.9,"Heart failure, unspecified",True,2024-03-18
+DX_00000502,ENC_00000730,M79.3,"Panniculitis, unspecified",True,2024-05-28
+DX_00000503,ENC_00000649,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",False,2024-01-06
+DX_00000504,ENC_00000321,M17.11,"Primary osteoarthritis, right knee",False,2023-11-01
+DX_00000505,ENC_00000739,E78.5,"Dyslipidemia, unspecified",True,2023-12-23
+DX_00000506,ENC_00000044,G47.33,Obstructive sleep apnea,False,2023-05-28
+DX_00000507,ENC_00000532,J20.9,"Acute bronchitis, unspecified",True,2023-10-12
+DX_00000508,ENC_00000631,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2024-10-18
+DX_00000509,ENC_00000454,J45.909,"Unspecified asthma, uncomplicated",False,2023-09-19
+DX_00000510,ENC_00000746,I10,Essential (primary) hypertension,True,2024-07-27
+DX_00000511,ENC_00000970,E03.9,"Hypothyroidism, unspecified",True,2024-05-05
+DX_00000512,ENC_00000880,E78.5,"Dyslipidemia, unspecified",True,2023-01-31
+DX_00000513,ENC_00000891,B34.9,"Viral infection, unspecified",True,2024-12-02
+DX_00000514,ENC_00000929,K58.9,Irritable bowel syndrome without diarrhea,True,2023-09-25
+DX_00000515,ENC_00000848,E78.5,"Dyslipidemia, unspecified",False,2023-01-12
+DX_00000516,ENC_00000868,E11.9,Type 2 diabetes mellitus without complications,True,2023-07-10
+DX_00000517,ENC_00000774,J06.9,"Acute upper respiratory infection, unspecified",False,2024-02-04
+DX_00000518,ENC_00000083,R07.9,"Chest pain, unspecified",True,2024-06-20
+DX_00000519,ENC_00000543,L03.90,"Cellulitis, unspecified",False,2023-04-01
+DX_00000520,ENC_00000322,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",True,2024-08-22
+DX_00000521,ENC_00000786,L03.90,"Cellulitis, unspecified",True,2024-05-15
+DX_00000522,ENC_00000234,F32.9,"Major depressive disorder, single episode, unspecified",False,2023-10-28
+DX_00000523,ENC_00000540,N18.3,"Chronic kidney disease, stage 3",True,2023-04-21
+DX_00000524,ENC_00000252,I48.91,Unspecified atrial fibrillation,False,2023-03-21
+DX_00000525,ENC_00000836,B34.9,"Viral infection, unspecified",True,2024-10-13
+DX_00000526,ENC_00000765,I50.9,"Heart failure, unspecified",True,2024-03-08
+DX_00000527,ENC_00000449,I50.9,"Heart failure, unspecified",False,2024-02-21
+DX_00000528,ENC_00000239,J06.9,"Acute upper respiratory infection, unspecified",True,2023-08-02
+DX_00000529,ENC_00000490,L03.90,"Cellulitis, unspecified",True,2024-03-22
+DX_00000530,ENC_00000882,D64.9,"Anemia, unspecified",False,2023-01-18
+DX_00000531,ENC_00000464,M79.3,"Panniculitis, unspecified",False,2023-02-23
+DX_00000532,ENC_00000941,M54.5,Low back pain,True,2024-08-31
+DX_00000533,ENC_00000314,Z87.891,Personal history of nicotine dependence,True,2023-08-28
+DX_00000534,ENC_00000175,N18.3,"Chronic kidney disease, stage 3",True,2024-02-22
+DX_00000535,ENC_00000706,N39.0,"Urinary tract infection, site not specified",False,2024-04-30
+DX_00000536,ENC_00000180,N18.3,"Chronic kidney disease, stage 3",True,2024-03-19
+DX_00000537,ENC_00000932,M54.5,Low back pain,True,2024-07-19
+DX_00000538,ENC_00000385,K58.9,Irritable bowel syndrome without diarrhea,True,2024-08-21
+DX_00000539,ENC_00000295,E78.5,"Dyslipidemia, unspecified",True,2023-05-03
+DX_00000540,ENC_00000215,F32.9,"Major depressive disorder, single episode, unspecified",False,2024-02-24
+DX_00000541,ENC_00000986,B34.9,"Viral infection, unspecified",True,2024-07-19
+DX_00000542,ENC_00000715,S72.001A,"Fracture of unspecified part of neck of right femur, initial",True,2023-08-04
+DX_00000543,ENC_00000762,M54.5,Low back pain,True,2024-02-24
+DX_00000544,ENC_00000874,M79.3,"Panniculitis, unspecified",True,2024-12-09
+DX_00000545,ENC_00000769,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2024-07-04
+DX_00000546,ENC_00000075,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2023-08-16
+DX_00000547,ENC_00000344,Z87.891,Personal history of nicotine dependence,True,2023-08-25
+DX_00000548,ENC_00000714,R07.9,"Chest pain, unspecified",True,2024-10-05
+DX_00000549,ENC_00000142,M17.11,"Primary osteoarthritis, right knee",False,2023-11-26
+DX_00000550,ENC_00000718,J06.9,"Acute upper respiratory infection, unspecified",True,2024-04-13
+DX_00000551,ENC_00000199,I50.9,"Heart failure, unspecified",True,2024-11-10
+DX_00000552,ENC_00000919,I50.9,"Heart failure, unspecified",True,2024-05-01
+DX_00000553,ENC_00000171,G47.33,Obstructive sleep apnea,True,2024-07-02
+DX_00000554,ENC_00000406,B34.9,"Viral infection, unspecified",True,2024-08-01
+DX_00000555,ENC_00000828,F32.9,"Major depressive disorder, single episode, unspecified",True,2024-09-14
+DX_00000556,ENC_00000228,G43.909,"Migraine, unspecified, not intractable",True,2024-02-19
+DX_00000557,ENC_00000411,F32.9,"Major depressive disorder, single episode, unspecified",False,2023-08-07
+DX_00000558,ENC_00000952,J45.909,"Unspecified asthma, uncomplicated",False,2024-12-21
+DX_00000559,ENC_00000898,B34.9,"Viral infection, unspecified",True,2024-01-16
+DX_00000560,ENC_00000935,J20.9,"Acute bronchitis, unspecified",True,2023-03-28
+DX_00000561,ENC_00000691,R07.9,"Chest pain, unspecified",False,2024-04-05
+DX_00000562,ENC_00000878,R10.9,Unspecified abdominal pain,False,2024-02-15
+DX_00000563,ENC_00000787,E03.9,"Hypothyroidism, unspecified",True,2024-11-21
+DX_00000564,ENC_00000062,D64.9,"Anemia, unspecified",True,2024-06-08
+DX_00000565,ENC_00000327,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,False,2024-03-22
+DX_00000566,ENC_00000716,M54.5,Low back pain,False,2023-10-27
+DX_00000567,ENC_00000963,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2024-02-12
+DX_00000568,ENC_00000959,J20.9,"Acute bronchitis, unspecified",True,2024-09-28
+DX_00000569,ENC_00000879,G43.909,"Migraine, unspecified, not intractable",False,2024-01-10
+DX_00000570,ENC_00000133,B34.9,"Viral infection, unspecified",False,2023-08-21
+DX_00000571,ENC_00000584,G47.33,Obstructive sleep apnea,True,2024-09-29
+DX_00000572,ENC_00000590,L03.90,"Cellulitis, unspecified",True,2024-10-11
+DX_00000573,ENC_00000189,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2023-02-18
+DX_00000574,ENC_00000356,I48.91,Unspecified atrial fibrillation,True,2023-07-05
+DX_00000575,ENC_00000071,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2023-07-24
+DX_00000576,ENC_00000263,E78.5,"Dyslipidemia, unspecified",True,2023-03-19
+DX_00000577,ENC_00000306,J20.9,"Acute bronchitis, unspecified",False,2024-04-25
+DX_00000578,ENC_00000558,D64.9,"Anemia, unspecified",True,2024-01-21
+DX_00000579,ENC_00000224,G47.33,Obstructive sleep apnea,False,2023-07-13
+DX_00000580,ENC_00000328,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",False,2023-04-13
+DX_00000581,ENC_00000762,G43.909,"Migraine, unspecified, not intractable",False,2024-09-08
+DX_00000582,ENC_00000588,D64.9,"Anemia, unspecified",True,2024-01-11
+DX_00000583,ENC_00000074,R10.9,Unspecified abdominal pain,True,2023-10-14
+DX_00000584,ENC_00000511,N18.3,"Chronic kidney disease, stage 3",True,2024-04-26
+DX_00000585,ENC_00000142,E03.9,"Hypothyroidism, unspecified",False,2024-12-23
+DX_00000586,ENC_00000585,B34.9,"Viral infection, unspecified",False,2023-09-07
+DX_00000587,ENC_00000102,M17.11,"Primary osteoarthritis, right knee",True,2023-07-20
+DX_00000588,ENC_00000606,Z87.891,Personal history of nicotine dependence,True,2024-06-19
+DX_00000589,ENC_00000581,J06.9,"Acute upper respiratory infection, unspecified",True,2024-04-05
+DX_00000590,ENC_00000065,F32.9,"Major depressive disorder, single episode, unspecified",False,2023-10-27
+DX_00000591,ENC_00000193,Z87.891,Personal history of nicotine dependence,True,2024-04-22
+DX_00000592,ENC_00000953,R07.9,"Chest pain, unspecified",False,2023-03-24
+DX_00000593,ENC_00000062,G43.909,"Migraine, unspecified, not intractable",False,2024-04-02
+DX_00000594,ENC_00000532,M17.11,"Primary osteoarthritis, right knee",False,2024-11-21
+DX_00000595,ENC_00000241,N39.0,"Urinary tract infection, site not specified",True,2023-10-25
+DX_00000596,ENC_00000715,G43.909,"Migraine, unspecified, not intractable",False,2023-12-30
+DX_00000597,ENC_00000410,N39.0,"Urinary tract infection, site not specified",False,2024-12-18
+DX_00000598,ENC_00000300,J20.9,"Acute bronchitis, unspecified",True,2023-02-09
+DX_00000599,ENC_00000195,J06.9,"Acute upper respiratory infection, unspecified",True,2024-09-16
+DX_00000600,ENC_00000454,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,False,2023-12-06
+DX_00000601,ENC_00000574,M79.3,"Panniculitis, unspecified",False,2024-05-30
+DX_00000602,ENC_00000619,K21.0,Gastro-esophageal reflux disease with esophagitis,False,2023-04-18
+DX_00000603,ENC_00000637,I25.10,Atherosclerotic heart disease of native coronary artery,False,2023-11-12
+DX_00000604,ENC_00000301,I48.91,Unspecified atrial fibrillation,False,2023-04-24
+DX_00000605,ENC_00000779,E03.9,"Hypothyroidism, unspecified",False,2023-06-16
+DX_00000606,ENC_00000456,J18.9,"Pneumonia, unspecified organism",True,2023-09-18
+DX_00000607,ENC_00000989,R07.9,"Chest pain, unspecified",True,2024-09-09
+DX_00000608,ENC_00000202,M79.3,"Panniculitis, unspecified",True,2023-08-12
+DX_00000609,ENC_00000674,M17.11,"Primary osteoarthritis, right knee",True,2023-09-19
+DX_00000610,ENC_00000856,I10,Essential (primary) hypertension,False,2023-09-08
+DX_00000611,ENC_00000302,I25.10,Atherosclerotic heart disease of native coronary artery,True,2024-06-09
+DX_00000612,ENC_00000624,S72.001A,"Fracture of unspecified part of neck of right femur, initial",False,2024-12-10
+DX_00000613,ENC_00000337,E11.9,Type 2 diabetes mellitus without complications,True,2023-05-06
+DX_00000614,ENC_00000032,I48.91,Unspecified atrial fibrillation,False,2023-07-25
+DX_00000615,ENC_00000971,I48.91,Unspecified atrial fibrillation,False,2023-05-20
+DX_00000616,ENC_00000098,R10.9,Unspecified abdominal pain,False,2023-03-03
+DX_00000617,ENC_00000984,E78.5,"Dyslipidemia, unspecified",True,2023-10-10
+DX_00000618,ENC_00000759,J18.9,"Pneumonia, unspecified organism",True,2023-02-23
+DX_00000619,ENC_00000773,G43.909,"Migraine, unspecified, not intractable",False,2023-12-12
+DX_00000620,ENC_00000191,I50.9,"Heart failure, unspecified",True,2024-06-07
+DX_00000621,ENC_00000541,J20.9,"Acute bronchitis, unspecified",False,2023-05-16
+DX_00000622,ENC_00000048,E03.9,"Hypothyroidism, unspecified",True,2023-11-26
+DX_00000623,ENC_00000250,J45.909,"Unspecified asthma, uncomplicated",True,2023-05-24
+DX_00000624,ENC_00000226,F32.9,"Major depressive disorder, single episode, unspecified",True,2024-03-11
+DX_00000625,ENC_00000272,I48.91,Unspecified atrial fibrillation,False,2023-10-09
+DX_00000626,ENC_00000665,G43.909,"Migraine, unspecified, not intractable",False,2023-05-16
+DX_00000627,ENC_00000485,E03.9,"Hypothyroidism, unspecified",False,2024-05-03
+DX_00000628,ENC_00000328,J06.9,"Acute upper respiratory infection, unspecified",False,2024-12-21
+DX_00000629,ENC_00000797,I25.10,Atherosclerotic heart disease of native coronary artery,True,2024-02-05
+DX_00000630,ENC_00000180,R07.9,"Chest pain, unspecified",False,2024-03-24
+DX_00000631,ENC_00000814,Z87.891,Personal history of nicotine dependence,False,2024-09-26
+DX_00000632,ENC_00000665,M79.3,"Panniculitis, unspecified",False,2024-09-19
+DX_00000633,ENC_00000746,E11.9,Type 2 diabetes mellitus without complications,False,2024-10-30
+DX_00000634,ENC_00000023,B34.9,"Viral infection, unspecified",True,2023-09-27
+DX_00000635,ENC_00000930,R07.9,"Chest pain, unspecified",True,2023-01-17
+DX_00000636,ENC_00000963,R10.9,Unspecified abdominal pain,False,2023-09-26
+DX_00000637,ENC_00000606,I10,Essential (primary) hypertension,False,2024-04-26
+DX_00000638,ENC_00000370,I10,Essential (primary) hypertension,True,2023-08-07
+DX_00000639,ENC_00000245,S72.001A,"Fracture of unspecified part of neck of right femur, initial",False,2023-11-15
+DX_00000640,ENC_00000802,I48.91,Unspecified atrial fibrillation,False,2023-08-26
+DX_00000641,ENC_00000160,S72.001A,"Fracture of unspecified part of neck of right femur, initial",True,2024-06-28
+DX_00000642,ENC_00000373,K58.9,Irritable bowel syndrome without diarrhea,True,2023-10-12
+DX_00000643,ENC_00000285,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2023-02-06
+DX_00000644,ENC_00000521,J20.9,"Acute bronchitis, unspecified",True,2023-04-13
+DX_00000645,ENC_00000450,J06.9,"Acute upper respiratory infection, unspecified",True,2024-12-23
+DX_00000646,ENC_00000697,M54.5,Low back pain,True,2024-03-05
+DX_00000647,ENC_00000807,I48.91,Unspecified atrial fibrillation,True,2024-10-15
+DX_00000648,ENC_00000647,J18.9,"Pneumonia, unspecified organism",True,2023-08-27
+DX_00000649,ENC_00000622,L03.90,"Cellulitis, unspecified",True,2024-10-06
+DX_00000650,ENC_00000581,G43.909,"Migraine, unspecified, not intractable",False,2023-05-05
+DX_00000651,ENC_00000136,G43.909,"Migraine, unspecified, not intractable",False,2024-07-18
+DX_00000652,ENC_00000096,J18.9,"Pneumonia, unspecified organism",True,2024-08-22
+DX_00000653,ENC_00000119,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2024-09-01
+DX_00000654,ENC_00000374,E03.9,"Hypothyroidism, unspecified",False,2024-08-29
+DX_00000655,ENC_00000274,I50.9,"Heart failure, unspecified",False,2023-07-07
+DX_00000656,ENC_00000870,G47.33,Obstructive sleep apnea,False,2023-09-13
+DX_00000657,ENC_00000878,I50.9,"Heart failure, unspecified",False,2024-08-07
+DX_00000658,ENC_00000850,L03.90,"Cellulitis, unspecified",True,2024-06-13
+DX_00000659,ENC_00000177,R10.9,Unspecified abdominal pain,False,2024-11-06
+DX_00000660,ENC_00000873,N18.3,"Chronic kidney disease, stage 3",False,2024-01-27
+DX_00000661,ENC_00000749,F32.9,"Major depressive disorder, single episode, unspecified",True,2024-10-19
+DX_00000662,ENC_00000784,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",False,2024-04-12
+DX_00000663,ENC_00000277,L03.90,"Cellulitis, unspecified",True,2023-09-10
+DX_00000664,ENC_00000138,M17.11,"Primary osteoarthritis, right knee",False,2024-11-02
+DX_00000665,ENC_00000874,I25.10,Atherosclerotic heart disease of native coronary artery,False,2024-07-14
+DX_00000666,ENC_00000132,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2023-06-25
+DX_00000667,ENC_00000044,G43.909,"Migraine, unspecified, not intractable",False,2024-04-10
+DX_00000668,ENC_00000123,J06.9,"Acute upper respiratory infection, unspecified",True,2024-07-30
+DX_00000669,ENC_00000136,N18.3,"Chronic kidney disease, stage 3",False,2023-10-16
+DX_00000670,ENC_00000367,I48.91,Unspecified atrial fibrillation,False,2023-02-19
+DX_00000671,ENC_00000373,F32.9,"Major depressive disorder, single episode, unspecified",False,2023-01-04
+DX_00000672,ENC_00000126,N18.3,"Chronic kidney disease, stage 3",True,2024-09-22
+DX_00000673,ENC_00000439,I10,Essential (primary) hypertension,True,2024-05-14
+DX_00000674,ENC_00000787,I50.9,"Heart failure, unspecified",False,2024-11-06
+DX_00000675,ENC_00000576,D64.9,"Anemia, unspecified",True,2023-08-11
+DX_00000676,ENC_00000808,I25.10,Atherosclerotic heart disease of native coronary artery,False,2024-10-29
+DX_00000677,ENC_00000744,J45.909,"Unspecified asthma, uncomplicated",False,2023-09-19
+DX_00000678,ENC_00000051,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",False,2024-11-15
+DX_00000679,ENC_00000137,K58.9,Irritable bowel syndrome without diarrhea,True,2024-06-18
+DX_00000680,ENC_00000158,M54.5,Low back pain,False,2024-01-11
+DX_00000681,ENC_00000056,Z87.891,Personal history of nicotine dependence,True,2023-03-02
+DX_00000682,ENC_00000593,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2023-12-22
+DX_00000683,ENC_00000744,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,False,2024-10-07
+DX_00000684,ENC_00000428,R07.9,"Chest pain, unspecified",False,2023-01-24
+DX_00000685,ENC_00000443,J20.9,"Acute bronchitis, unspecified",False,2023-10-20
+DX_00000686,ENC_00000911,I10,Essential (primary) hypertension,False,2024-07-10
+DX_00000687,ENC_00000964,B34.9,"Viral infection, unspecified",True,2024-11-21
+DX_00000688,ENC_00000326,F32.9,"Major depressive disorder, single episode, unspecified",True,2023-12-22
+DX_00000689,ENC_00000640,F32.9,"Major depressive disorder, single episode, unspecified",True,2024-07-28
+DX_00000690,ENC_00000638,F32.9,"Major depressive disorder, single episode, unspecified",True,2023-01-29
+DX_00000691,ENC_00000829,E11.9,Type 2 diabetes mellitus without complications,True,2023-12-23
+DX_00000692,ENC_00000080,J20.9,"Acute bronchitis, unspecified",True,2023-12-31
+DX_00000693,ENC_00000474,R10.9,Unspecified abdominal pain,False,2024-08-30
+DX_00000694,ENC_00000377,B34.9,"Viral infection, unspecified",True,2024-02-13
+DX_00000695,ENC_00000869,L03.90,"Cellulitis, unspecified",False,2023-09-23
+DX_00000696,ENC_00000919,E11.9,Type 2 diabetes mellitus without complications,False,2023-10-18
+DX_00000697,ENC_00000333,R07.9,"Chest pain, unspecified",False,2024-07-20
+DX_00000698,ENC_00000175,L03.90,"Cellulitis, unspecified",False,2023-06-02
+DX_00000699,ENC_00000657,Z87.891,Personal history of nicotine dependence,True,2023-08-07
+DX_00000700,ENC_00000441,I50.9,"Heart failure, unspecified",False,2023-06-22
+DX_00000701,ENC_00000126,K21.0,Gastro-esophageal reflux disease with esophagitis,False,2024-08-30
+DX_00000702,ENC_00000694,D64.9,"Anemia, unspecified",False,2024-09-26
+DX_00000703,ENC_00000219,E11.9,Type 2 diabetes mellitus without complications,True,2023-01-12
+DX_00000704,ENC_00000948,R07.9,"Chest pain, unspecified",True,2024-05-30
+DX_00000705,ENC_00000278,N18.3,"Chronic kidney disease, stage 3",True,2023-12-28
+DX_00000706,ENC_00000485,N18.3,"Chronic kidney disease, stage 3",False,2024-08-01
+DX_00000707,ENC_00000595,M54.5,Low back pain,False,2024-10-18
+DX_00000708,ENC_00000935,E11.9,Type 2 diabetes mellitus without complications,False,2024-04-21
+DX_00000709,ENC_00000995,M17.11,"Primary osteoarthritis, right knee",True,2024-07-30
+DX_00000710,ENC_00000141,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2023-03-23
+DX_00000711,ENC_00000846,I48.91,Unspecified atrial fibrillation,True,2024-09-08
+DX_00000712,ENC_00000607,G43.909,"Migraine, unspecified, not intractable",True,2024-11-23
+DX_00000713,ENC_00000877,M54.5,Low back pain,True,2023-12-06
+DX_00000714,ENC_00000706,B34.9,"Viral infection, unspecified",False,2024-03-16
+DX_00000715,ENC_00000110,G43.909,"Migraine, unspecified, not intractable",False,2024-09-08
+DX_00000716,ENC_00000052,R10.9,Unspecified abdominal pain,True,2023-08-14
+DX_00000717,ENC_00000615,J18.9,"Pneumonia, unspecified organism",True,2024-01-06
+DX_00000718,ENC_00000613,B34.9,"Viral infection, unspecified",False,2023-01-28
+DX_00000719,ENC_00000654,I48.91,Unspecified atrial fibrillation,False,2023-01-16
+DX_00000720,ENC_00000713,I48.91,Unspecified atrial fibrillation,False,2023-10-04
+DX_00000721,ENC_00000970,S72.001A,"Fracture of unspecified part of neck of right femur, initial",False,2023-11-29
+DX_00000722,ENC_00000319,I50.9,"Heart failure, unspecified",False,2024-04-27
+DX_00000723,ENC_00000199,E03.9,"Hypothyroidism, unspecified",False,2024-07-19
+DX_00000724,ENC_00000796,E03.9,"Hypothyroidism, unspecified",True,2023-10-15
+DX_00000725,ENC_00000729,M54.5,Low back pain,True,2023-04-24
+DX_00000726,ENC_00000046,I50.9,"Heart failure, unspecified",False,2023-02-07
+DX_00000727,ENC_00000505,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2024-03-29
+DX_00000728,ENC_00000540,E11.9,Type 2 diabetes mellitus without complications,False,2023-06-15
+DX_00000729,ENC_00000514,J18.9,"Pneumonia, unspecified organism",True,2024-11-24
+DX_00000730,ENC_00000895,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2023-07-24
+DX_00000731,ENC_00000017,G43.909,"Migraine, unspecified, not intractable",True,2023-09-02
+DX_00000732,ENC_00000315,J18.9,"Pneumonia, unspecified organism",False,2023-11-29
+DX_00000733,ENC_00000436,M54.5,Low back pain,True,2024-01-31
+DX_00000734,ENC_00000388,B34.9,"Viral infection, unspecified",True,2024-05-21
+DX_00000735,ENC_00000077,E03.9,"Hypothyroidism, unspecified",False,2023-05-01
+DX_00000736,ENC_00000978,I10,Essential (primary) hypertension,True,2023-09-16
+DX_00000737,ENC_00000899,J20.9,"Acute bronchitis, unspecified",True,2024-12-22
+DX_00000738,ENC_00000371,E03.9,"Hypothyroidism, unspecified",False,2024-02-14
+DX_00000739,ENC_00000165,K58.9,Irritable bowel syndrome without diarrhea,False,2023-11-06
+DX_00000740,ENC_00000609,I10,Essential (primary) hypertension,True,2024-12-06
+DX_00000741,ENC_00000617,E03.9,"Hypothyroidism, unspecified",True,2023-03-09
+DX_00000742,ENC_00000024,B34.9,"Viral infection, unspecified",True,2023-04-24
+DX_00000743,ENC_00000712,E11.9,Type 2 diabetes mellitus without complications,True,2023-08-08
+DX_00000744,ENC_00000035,E03.9,"Hypothyroidism, unspecified",True,2023-08-08
+DX_00000745,ENC_00000514,J06.9,"Acute upper respiratory infection, unspecified",False,2024-04-17
+DX_00000746,ENC_00000801,I48.91,Unspecified atrial fibrillation,True,2024-12-30
+DX_00000747,ENC_00000844,L03.90,"Cellulitis, unspecified",True,2024-01-21
+DX_00000748,ENC_00000854,F32.9,"Major depressive disorder, single episode, unspecified",True,2023-10-25
+DX_00000749,ENC_00000461,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2024-08-28
+DX_00000750,ENC_00000138,J45.909,"Unspecified asthma, uncomplicated",False,2023-09-10
+DX_00000751,ENC_00000849,M54.5,Low back pain,True,2024-02-09
+DX_00000752,ENC_00000574,J45.909,"Unspecified asthma, uncomplicated",False,2024-05-06
+DX_00000753,ENC_00000811,M54.5,Low back pain,True,2023-12-23
+DX_00000754,ENC_00000709,M17.11,"Primary osteoarthritis, right knee",True,2024-03-03
+DX_00000755,ENC_00000889,I50.9,"Heart failure, unspecified",False,2023-08-03
+DX_00000756,ENC_00000571,E11.9,Type 2 diabetes mellitus without complications,False,2024-01-15
+DX_00000757,ENC_00000265,R10.9,Unspecified abdominal pain,True,2023-08-02
+DX_00000758,ENC_00000333,D64.9,"Anemia, unspecified",False,2023-04-08
+DX_00000759,ENC_00000188,F32.9,"Major depressive disorder, single episode, unspecified",False,2024-06-11
+DX_00000760,ENC_00000063,I50.9,"Heart failure, unspecified",False,2024-10-27
+DX_00000761,ENC_00000820,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",True,2024-06-11
+DX_00000762,ENC_00000279,E78.5,"Dyslipidemia, unspecified",False,2024-12-10
+DX_00000763,ENC_00000542,J45.909,"Unspecified asthma, uncomplicated",False,2024-09-11
+DX_00000764,ENC_00000171,M54.5,Low back pain,False,2024-06-18
+DX_00000765,ENC_00000503,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,False,2024-07-07
+DX_00000766,ENC_00000964,J45.909,"Unspecified asthma, uncomplicated",False,2024-07-02
+DX_00000767,ENC_00000533,M54.5,Low back pain,True,2023-11-24
+DX_00000768,ENC_00000299,M17.11,"Primary osteoarthritis, right knee",True,2023-06-14
+DX_00000769,ENC_00000201,K58.9,Irritable bowel syndrome without diarrhea,True,2023-04-26
+DX_00000770,ENC_00000135,J45.909,"Unspecified asthma, uncomplicated",False,2023-05-30
+DX_00000771,ENC_00000272,I25.10,Atherosclerotic heart disease of native coronary artery,False,2024-06-01
+DX_00000772,ENC_00000535,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",False,2023-02-01
+DX_00000773,ENC_00000442,E78.5,"Dyslipidemia, unspecified",False,2024-10-18
+DX_00000774,ENC_00000087,I25.10,Atherosclerotic heart disease of native coronary artery,True,2023-10-20
+DX_00000775,ENC_00000031,I50.9,"Heart failure, unspecified",False,2024-11-19
+DX_00000776,ENC_00000121,G47.33,Obstructive sleep apnea,True,2023-06-26
+DX_00000777,ENC_00000069,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2023-03-02
+DX_00000778,ENC_00000646,K58.9,Irritable bowel syndrome without diarrhea,False,2024-08-11
+DX_00000779,ENC_00000883,I10,Essential (primary) hypertension,True,2024-02-20
+DX_00000780,ENC_00000961,I50.9,"Heart failure, unspecified",False,2024-01-18
+DX_00000781,ENC_00000827,J45.909,"Unspecified asthma, uncomplicated",True,2024-08-20
+DX_00000782,ENC_00000496,R07.9,"Chest pain, unspecified",True,2024-12-03
+DX_00000783,ENC_00000924,E11.9,Type 2 diabetes mellitus without complications,True,2023-01-07
+DX_00000784,ENC_00000146,Z87.891,Personal history of nicotine dependence,True,2023-03-26
+DX_00000785,ENC_00000984,K21.0,Gastro-esophageal reflux disease with esophagitis,False,2024-02-02
+DX_00000786,ENC_00000333,I25.10,Atherosclerotic heart disease of native coronary artery,False,2024-01-28
+DX_00000787,ENC_00000481,L03.90,"Cellulitis, unspecified",True,2023-02-16
+DX_00000788,ENC_00000906,I10,Essential (primary) hypertension,True,2023-12-07
+DX_00000789,ENC_00000263,I25.10,Atherosclerotic heart disease of native coronary artery,False,2024-05-12
+DX_00000790,ENC_00000293,K21.0,Gastro-esophageal reflux disease with esophagitis,False,2024-08-28
+DX_00000791,ENC_00000992,J06.9,"Acute upper respiratory infection, unspecified",True,2024-04-22
+DX_00000792,ENC_00000429,E03.9,"Hypothyroidism, unspecified",False,2024-03-01
+DX_00000793,ENC_00000086,I50.9,"Heart failure, unspecified",True,2024-03-01
+DX_00000794,ENC_00000016,D64.9,"Anemia, unspecified",True,2024-05-29
+DX_00000795,ENC_00000728,I48.91,Unspecified atrial fibrillation,False,2023-05-09
+DX_00000796,ENC_00000628,B34.9,"Viral infection, unspecified",False,2023-09-06
+DX_00000797,ENC_00000118,G47.33,Obstructive sleep apnea,True,2023-05-11
+DX_00000798,ENC_00000270,Z87.891,Personal history of nicotine dependence,False,2024-11-19
+DX_00000799,ENC_00000395,N39.0,"Urinary tract infection, site not specified",True,2023-11-19
+DX_00000800,ENC_00000979,J20.9,"Acute bronchitis, unspecified",True,2024-06-26
+DX_00000801,ENC_00000855,I25.10,Atherosclerotic heart disease of native coronary artery,True,2023-03-07
+DX_00000802,ENC_00000162,J06.9,"Acute upper respiratory infection, unspecified",False,2024-12-18
+DX_00000803,ENC_00000700,Z87.891,Personal history of nicotine dependence,False,2023-04-11
+DX_00000804,ENC_00000104,M54.5,Low back pain,True,2023-01-31
+DX_00000805,ENC_00000653,S72.001A,"Fracture of unspecified part of neck of right femur, initial",False,2023-07-10
+DX_00000806,ENC_00000167,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2024-07-31
+DX_00000807,ENC_00000300,R10.9,Unspecified abdominal pain,False,2024-02-19
+DX_00000808,ENC_00000028,R07.9,"Chest pain, unspecified",False,2024-12-14
+DX_00000809,ENC_00000424,D64.9,"Anemia, unspecified",True,2024-05-14
+DX_00000810,ENC_00000784,I48.91,Unspecified atrial fibrillation,False,2024-08-17
+DX_00000811,ENC_00000562,E78.5,"Dyslipidemia, unspecified",True,2023-02-15
+DX_00000812,ENC_00000883,E78.5,"Dyslipidemia, unspecified",False,2023-03-30
+DX_00000813,ENC_00000156,N39.0,"Urinary tract infection, site not specified",True,2024-11-28
+DX_00000814,ENC_00000324,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2024-01-10
+DX_00000815,ENC_00000348,M17.11,"Primary osteoarthritis, right knee",False,2024-12-01
+DX_00000816,ENC_00000121,M17.11,"Primary osteoarthritis, right knee",False,2023-09-03
+DX_00000817,ENC_00000956,I10,Essential (primary) hypertension,True,2024-07-11
+DX_00000818,ENC_00000652,I48.91,Unspecified atrial fibrillation,True,2023-09-14
+DX_00000819,ENC_00000528,E11.9,Type 2 diabetes mellitus without complications,True,2023-12-18
+DX_00000820,ENC_00000821,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2024-07-26
+DX_00000821,ENC_00000950,I25.10,Atherosclerotic heart disease of native coronary artery,False,2023-04-15
+DX_00000822,ENC_00000561,N18.3,"Chronic kidney disease, stage 3",True,2023-12-03
+DX_00000823,ENC_00000164,M79.3,"Panniculitis, unspecified",True,2024-06-09
+DX_00000824,ENC_00000062,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,False,2023-10-28
+DX_00000825,ENC_00000340,G47.33,Obstructive sleep apnea,True,2023-03-18
+DX_00000826,ENC_00000666,D64.9,"Anemia, unspecified",True,2024-05-25
+DX_00000827,ENC_00000312,L03.90,"Cellulitis, unspecified",True,2023-08-18
+DX_00000828,ENC_00000376,I25.10,Atherosclerotic heart disease of native coronary artery,True,2024-11-09
+DX_00000829,ENC_00000346,I25.10,Atherosclerotic heart disease of native coronary artery,True,2024-07-31
+DX_00000830,ENC_00000150,E11.9,Type 2 diabetes mellitus without complications,False,2023-02-01
+DX_00000831,ENC_00000888,G47.33,Obstructive sleep apnea,True,2024-08-30
+DX_00000832,ENC_00000585,Z87.891,Personal history of nicotine dependence,False,2023-02-27
+DX_00000833,ENC_00000581,Z87.891,Personal history of nicotine dependence,False,2023-04-14
+DX_00000834,ENC_00000977,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,False,2023-11-08
+DX_00000835,ENC_00000177,I50.9,"Heart failure, unspecified",False,2024-10-07
+DX_00000836,ENC_00000354,R10.9,Unspecified abdominal pain,False,2024-12-29
+DX_00000837,ENC_00000514,I48.91,Unspecified atrial fibrillation,False,2023-03-08
+DX_00000838,ENC_00000309,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",True,2024-11-20
+DX_00000839,ENC_00000119,Z87.891,Personal history of nicotine dependence,False,2024-01-09
+DX_00000840,ENC_00000519,D64.9,"Anemia, unspecified",False,2023-08-23
+DX_00000841,ENC_00000767,M54.5,Low back pain,False,2024-10-04
+DX_00000842,ENC_00000996,I50.9,"Heart failure, unspecified",True,2023-04-22
+DX_00000843,ENC_00000973,L03.90,"Cellulitis, unspecified",True,2024-01-24
+DX_00000844,ENC_00000916,E11.9,Type 2 diabetes mellitus without complications,False,2024-02-12
+DX_00000845,ENC_00000478,N39.0,"Urinary tract infection, site not specified",True,2023-02-23
+DX_00000846,ENC_00000414,J06.9,"Acute upper respiratory infection, unspecified",True,2023-08-27
+DX_00000847,ENC_00000587,R10.9,Unspecified abdominal pain,True,2023-10-22
+DX_00000848,ENC_00000351,J45.909,"Unspecified asthma, uncomplicated",True,2023-04-22
+DX_00000849,ENC_00000506,I10,Essential (primary) hypertension,True,2023-03-29
+DX_00000850,ENC_00000195,I48.91,Unspecified atrial fibrillation,False,2024-04-20
+DX_00000851,ENC_00000187,I25.10,Atherosclerotic heart disease of native coronary artery,True,2023-10-31
+DX_00000852,ENC_00000450,J18.9,"Pneumonia, unspecified organism",False,2023-11-01
+DX_00000853,ENC_00000496,R10.9,Unspecified abdominal pain,False,2023-10-17
+DX_00000854,ENC_00000515,M17.11,"Primary osteoarthritis, right knee",True,2023-07-27
+DX_00000855,ENC_00000696,K21.0,Gastro-esophageal reflux disease with esophagitis,False,2024-08-04
+DX_00000856,ENC_00000847,N39.0,"Urinary tract infection, site not specified",True,2024-01-05
+DX_00000857,ENC_00000273,B34.9,"Viral infection, unspecified",True,2023-08-08
+DX_00000858,ENC_00000880,J06.9,"Acute upper respiratory infection, unspecified",False,2023-08-19
+DX_00000859,ENC_00000052,K58.9,Irritable bowel syndrome without diarrhea,False,2023-12-15
+DX_00000860,ENC_00000263,N39.0,"Urinary tract infection, site not specified",False,2023-09-12
+DX_00000861,ENC_00000368,E03.9,"Hypothyroidism, unspecified",False,2024-03-27
+DX_00000862,ENC_00000133,L03.90,"Cellulitis, unspecified",False,2023-05-22
+DX_00000863,ENC_00000994,I48.91,Unspecified atrial fibrillation,False,2023-03-10
+DX_00000864,ENC_00000225,R07.9,"Chest pain, unspecified",False,2023-03-30
+DX_00000865,ENC_00000310,I48.91,Unspecified atrial fibrillation,True,2023-05-16
+DX_00000866,ENC_00000573,E03.9,"Hypothyroidism, unspecified",True,2024-10-16
+DX_00000867,ENC_00000877,I50.9,"Heart failure, unspecified",False,2024-11-29
+DX_00000868,ENC_00000016,E11.9,Type 2 diabetes mellitus without complications,False,2024-06-06
+DX_00000869,ENC_00000741,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,False,2024-10-21
+DX_00000870,ENC_00000195,M17.11,"Primary osteoarthritis, right knee",False,2024-03-17
+DX_00000871,ENC_00000763,J18.9,"Pneumonia, unspecified organism",True,2023-02-07
+DX_00000872,ENC_00000443,K58.9,Irritable bowel syndrome without diarrhea,False,2023-07-27
+DX_00000873,ENC_00000303,J06.9,"Acute upper respiratory infection, unspecified",True,2023-07-29
+DX_00000874,ENC_00000048,M54.5,Low back pain,False,2024-05-27
+DX_00000875,ENC_00000747,M54.5,Low back pain,False,2023-12-26
+DX_00000876,ENC_00000121,F32.9,"Major depressive disorder, single episode, unspecified",False,2024-07-30
+DX_00000877,ENC_00000499,K21.0,Gastro-esophageal reflux disease with esophagitis,False,2023-01-01
+DX_00000878,ENC_00000832,E11.9,Type 2 diabetes mellitus without complications,True,2024-01-16
+DX_00000879,ENC_00000562,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",False,2024-06-20
+DX_00000880,ENC_00000469,I50.9,"Heart failure, unspecified",False,2024-01-29
+DX_00000881,ENC_00000041,E03.9,"Hypothyroidism, unspecified",True,2023-02-19
+DX_00000882,ENC_00000456,K21.0,Gastro-esophageal reflux disease with esophagitis,False,2024-01-31
+DX_00000883,ENC_00000534,F32.9,"Major depressive disorder, single episode, unspecified",True,2023-02-01
+DX_00000884,ENC_00000371,I25.10,Atherosclerotic heart disease of native coronary artery,False,2024-06-28
+DX_00000885,ENC_00000182,S72.001A,"Fracture of unspecified part of neck of right femur, initial",True,2024-12-12
+DX_00000886,ENC_00000517,J45.909,"Unspecified asthma, uncomplicated",True,2023-08-22
+DX_00000887,ENC_00000657,S72.001A,"Fracture of unspecified part of neck of right femur, initial",False,2023-01-26
+DX_00000888,ENC_00000869,B34.9,"Viral infection, unspecified",False,2024-07-07
+DX_00000889,ENC_00000590,G47.33,Obstructive sleep apnea,False,2024-03-09
+DX_00000890,ENC_00000231,N18.3,"Chronic kidney disease, stage 3",True,2023-03-02
+DX_00000891,ENC_00000809,N39.0,"Urinary tract infection, site not specified",True,2024-07-06
+DX_00000892,ENC_00000348,E03.9,"Hypothyroidism, unspecified",False,2024-03-16
+DX_00000893,ENC_00000479,J18.9,"Pneumonia, unspecified organism",False,2023-05-10
+DX_00000894,ENC_00000209,R07.9,"Chest pain, unspecified",True,2023-12-20
+DX_00000895,ENC_00000675,E11.9,Type 2 diabetes mellitus without complications,True,2023-07-17
+DX_00000896,ENC_00000680,J45.909,"Unspecified asthma, uncomplicated",True,2024-10-24
+DX_00000897,ENC_00000278,D64.9,"Anemia, unspecified",False,2024-12-16
+DX_00000898,ENC_00000749,B34.9,"Viral infection, unspecified",False,2024-11-24
+DX_00000899,ENC_00000688,R07.9,"Chest pain, unspecified",False,2024-01-06
+DX_00000900,ENC_00000053,N39.0,"Urinary tract infection, site not specified",True,2024-12-19
+DX_00000901,ENC_00000861,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,False,2023-05-27
+DX_00000902,ENC_00000010,K58.9,Irritable bowel syndrome without diarrhea,True,2024-12-16
+DX_00000903,ENC_00000658,I48.91,Unspecified atrial fibrillation,True,2024-05-12
+DX_00000904,ENC_00000739,G43.909,"Migraine, unspecified, not intractable",False,2023-02-17
+DX_00000905,ENC_00000748,M79.3,"Panniculitis, unspecified",True,2024-10-12
+DX_00000906,ENC_00000464,S72.001A,"Fracture of unspecified part of neck of right femur, initial",False,2023-06-21
+DX_00000907,ENC_00000754,L03.90,"Cellulitis, unspecified",False,2024-09-04
+DX_00000908,ENC_00000817,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,True,2024-11-29
+DX_00000909,ENC_00000583,K21.0,Gastro-esophageal reflux disease with esophagitis,False,2023-11-11
+DX_00000910,ENC_00000158,M79.3,"Panniculitis, unspecified",False,2024-01-11
+DX_00000911,ENC_00000019,J06.9,"Acute upper respiratory infection, unspecified",False,2024-06-16
+DX_00000912,ENC_00000055,N18.3,"Chronic kidney disease, stage 3",True,2024-02-24
+DX_00000913,ENC_00000956,S72.001A,"Fracture of unspecified part of neck of right femur, initial",False,2024-01-31
+DX_00000914,ENC_00000727,Z87.891,Personal history of nicotine dependence,True,2024-06-05
+DX_00000915,ENC_00000968,J06.9,"Acute upper respiratory infection, unspecified",False,2023-07-06
+DX_00000916,ENC_00000721,E11.9,Type 2 diabetes mellitus without complications,True,2024-10-06
+DX_00000917,ENC_00000021,I10,Essential (primary) hypertension,True,2023-02-02
+DX_00000918,ENC_00000282,F32.9,"Major depressive disorder, single episode, unspecified",True,2023-03-10
+DX_00000919,ENC_00000761,R10.9,Unspecified abdominal pain,True,2024-08-14
+DX_00000920,ENC_00000540,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,False,2023-07-10
+DX_00000921,ENC_00000935,E78.5,"Dyslipidemia, unspecified",False,2023-04-11
+DX_00000922,ENC_00000417,Z87.891,Personal history of nicotine dependence,False,2024-04-29
+DX_00000923,ENC_00000808,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",False,2023-10-12
+DX_00000924,ENC_00000723,E11.9,Type 2 diabetes mellitus without complications,False,2024-01-25
+DX_00000925,ENC_00000285,J20.9,"Acute bronchitis, unspecified",False,2024-07-18
+DX_00000926,ENC_00000532,E78.5,"Dyslipidemia, unspecified",False,2023-06-09
+DX_00000927,ENC_00000532,I48.91,Unspecified atrial fibrillation,False,2024-07-07
+DX_00000928,ENC_00000511,J20.9,"Acute bronchitis, unspecified",False,2023-02-16
+DX_00000929,ENC_00000842,F32.9,"Major depressive disorder, single episode, unspecified",True,2023-06-08
+DX_00000930,ENC_00000396,I25.10,Atherosclerotic heart disease of native coronary artery,False,2024-03-21
+DX_00000931,ENC_00000120,S72.001A,"Fracture of unspecified part of neck of right femur, initial",True,2024-11-26
+DX_00000932,ENC_00000097,N18.3,"Chronic kidney disease, stage 3",False,2024-06-06
+DX_00000933,ENC_00000120,E78.5,"Dyslipidemia, unspecified",False,2024-10-27
+DX_00000934,ENC_00000537,E78.5,"Dyslipidemia, unspecified",True,2023-06-04
+DX_00000935,ENC_00000153,E11.9,Type 2 diabetes mellitus without complications,True,2023-12-05
+DX_00000936,ENC_00000245,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,False,2023-12-31
+DX_00000937,ENC_00000772,R07.9,"Chest pain, unspecified",True,2024-11-29
+DX_00000938,ENC_00000516,I48.91,Unspecified atrial fibrillation,True,2024-07-27
+DX_00000939,ENC_00000393,L03.90,"Cellulitis, unspecified",False,2023-05-28
+DX_00000940,ENC_00000143,L03.90,"Cellulitis, unspecified",False,2023-05-24
+DX_00000941,ENC_00000504,N39.0,"Urinary tract infection, site not specified",True,2023-04-13
+DX_00000942,ENC_00000794,D64.9,"Anemia, unspecified",True,2023-04-03
+DX_00000943,ENC_00000847,M17.11,"Primary osteoarthritis, right knee",False,2023-10-13
+DX_00000944,ENC_00000858,J06.9,"Acute upper respiratory infection, unspecified",False,2024-02-28
+DX_00000945,ENC_00000220,Z87.891,Personal history of nicotine dependence,True,2023-04-29
+DX_00000946,ENC_00000839,I48.91,Unspecified atrial fibrillation,True,2023-01-29
+DX_00000947,ENC_00000160,M54.5,Low back pain,False,2024-05-25
+DX_00000948,ENC_00000076,I25.10,Atherosclerotic heart disease of native coronary artery,False,2023-01-30
+DX_00000949,ENC_00000611,I50.9,"Heart failure, unspecified",False,2024-01-01
+DX_00000950,ENC_00000692,J44.1,Chronic obstructive pulmonary disease with acute exacerbation,False,2023-05-18
+DX_00000951,ENC_00000639,K58.9,Irritable bowel syndrome without diarrhea,True,2024-04-19
+DX_00000952,ENC_00000032,E03.9,"Hypothyroidism, unspecified",False,2024-07-16
+DX_00000953,ENC_00000777,K58.9,Irritable bowel syndrome without diarrhea,False,2024-01-27
+DX_00000954,ENC_00000334,I25.10,Atherosclerotic heart disease of native coronary artery,False,2024-03-10
+DX_00000955,ENC_00000525,M17.11,"Primary osteoarthritis, right knee",False,2023-08-22
+DX_00000956,ENC_00000440,J45.909,"Unspecified asthma, uncomplicated",True,2023-02-24
+DX_00000957,ENC_00000892,K58.9,Irritable bowel syndrome without diarrhea,True,2023-10-19
+DX_00000958,ENC_00000940,L03.90,"Cellulitis, unspecified",True,2023-11-08
+DX_00000959,ENC_00000993,M79.3,"Panniculitis, unspecified",False,2024-07-01
+DX_00000960,ENC_00000352,E78.5,"Dyslipidemia, unspecified",True,2023-03-30
+DX_00000961,ENC_00000339,G43.909,"Migraine, unspecified, not intractable",True,2023-07-31
+DX_00000962,ENC_00000926,G47.33,Obstructive sleep apnea,True,2023-11-14
+DX_00000963,ENC_00000400,I10,Essential (primary) hypertension,True,2024-04-09
+DX_00000964,ENC_00000396,S72.001A,"Fracture of unspecified part of neck of right femur, initial",False,2023-03-28
+DX_00000965,ENC_00000202,G47.33,Obstructive sleep apnea,False,2024-02-13
+DX_00000966,ENC_00000962,G47.33,Obstructive sleep apnea,True,2023-08-28
+DX_00000967,ENC_00000530,D64.9,"Anemia, unspecified",True,2024-11-30
+DX_00000968,ENC_00000909,M54.5,Low back pain,False,2023-02-26
+DX_00000969,ENC_00000093,M54.5,Low back pain,False,2023-04-23
+DX_00000970,ENC_00000792,K58.9,Irritable bowel syndrome without diarrhea,False,2023-03-11
+DX_00000971,ENC_00000358,E03.9,"Hypothyroidism, unspecified",True,2024-11-22
+DX_00000972,ENC_00000396,R10.9,Unspecified abdominal pain,False,2023-07-03
+DX_00000973,ENC_00000828,J45.909,"Unspecified asthma, uncomplicated",False,2024-12-03
+DX_00000974,ENC_00000060,J45.909,"Unspecified asthma, uncomplicated",False,2023-10-03
+DX_00000975,ENC_00000477,J06.9,"Acute upper respiratory infection, unspecified",True,2023-08-21
+DX_00000976,ENC_00000726,I25.10,Atherosclerotic heart disease of native coronary artery,True,2023-02-23
+DX_00000977,ENC_00000612,Z87.891,Personal history of nicotine dependence,True,2023-09-14
+DX_00000978,ENC_00000001,M79.3,"Panniculitis, unspecified",False,2023-03-31
+DX_00000979,ENC_00000555,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2024-10-24
+DX_00000980,ENC_00000311,R07.9,"Chest pain, unspecified",True,2024-03-10
+DX_00000981,ENC_00000168,K21.0,Gastro-esophageal reflux disease with esophagitis,True,2024-09-16
+DX_00000982,ENC_00000192,N39.0,"Urinary tract infection, site not specified",True,2024-02-12
+DX_00000983,ENC_00000034,J45.909,"Unspecified asthma, uncomplicated",True,2023-09-26
+DX_00000984,ENC_00000034,E03.9,"Hypothyroidism, unspecified",False,2024-10-30
+DX_00000985,ENC_00000688,E03.9,"Hypothyroidism, unspecified",False,2024-01-01
+DX_00000986,ENC_00000417,S72.001A,"Fracture of unspecified part of neck of right femur, initial",False,2023-12-17
+DX_00000987,ENC_00000708,K80.20,"Calculus of gallbladder without cholecystitis, without obstruction",False,2023-10-26
+DX_00000988,ENC_00000998,M17.11,"Primary osteoarthritis, right knee",False,2023-06-08
+DX_00000989,ENC_00000158,D64.9,"Anemia, unspecified",False,2024-05-01
+DX_00000990,ENC_00000757,E03.9,"Hypothyroidism, unspecified",False,2024-06-09
+DX_00000991,ENC_00000500,I50.9,"Heart failure, unspecified",False,2023-12-21
+DX_00000992,ENC_00000366,R10.9,Unspecified abdominal pain,False,2024-09-12
+DX_00000993,ENC_00000340,G43.909,"Migraine, unspecified, not intractable",False,2024-02-05
+DX_00000994,ENC_00000858,R10.9,Unspecified abdominal pain,False,2024-02-09
+DX_00000995,ENC_00000335,R10.9,Unspecified abdominal pain,True,2023-04-06
+DX_00000996,ENC_00000583,R10.9,Unspecified abdominal pain,False,2024-12-07
+DX_00000997,ENC_00000327,G47.33,Obstructive sleep apnea,False,2024-07-23
+DX_00000998,ENC_00000114,I25.10,Atherosclerotic heart disease of native coronary artery,False,2024-01-27
+DX_00000999,ENC_00000797,G43.909,"Migraine, unspecified, not intractable",False,2023-12-18
+DX_00001000,ENC_00000919,M79.3,"Panniculitis, unspecified",False,2024-10-27

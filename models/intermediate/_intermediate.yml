@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: int_encounter_enriched
+    description: "Encounters joined with patient demographics + provider + department"
+    config:
+      materialized: table
+
+  - name: int_patient_diagnoses
+    description: "Patient diagnosis history with chronic condition flags"
+    config:
+      materialized: table
+
+  - name: int_readmission_30day
+    description: "30-day readmission calculation using LAG window"
+    config:
+      materialized: table
+
+  - name: int_claim_reconciliation
+    description: "Claims matched to encounters and procedures with variance calculation"
+    config:
+      materialized: table
+
+  - name: int_lab_trending
+    description: "Longitudinal lab result trends per patient"
+    config:
+      materialized: table
+
+  - name: int_medication_utilization
+    description: "Medication prescribing patterns by provider and department"
+    config:
+      materialized: table

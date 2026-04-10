@@ -1,0 +1,295 @@
+version: 2
+
+sources:
+  - name: raw
+    description: >
+      Raw healthcare data for MedFlow.
+      Loaded from CSV seeds into the raw schema.
+    meta:
+      compliance_framework: HIPAA
+    schema: raw
+    loader: seed
+    loaded_at_field: _loaded_at
+    freshness:
+      warn_after: {count: 24, period: hour}
+      error_after: {count: 48, period: hour}
+    tables:
+      - name: raw_patients
+        description: "Raw patients data"
+        columns:
+          - name: patient_id
+            description: "Patient Id"
+          - name: full_name
+            description: "Full Name"
+          - name: date_of_birth
+            description: "Date Of Birth"
+          - name: ssn
+            description: "Ssn"
+          - name: gender
+            description: "Gender"
+          - name: race
+            description: "Race"
+          - name: ethnicity
+            description: "Ethnicity"
+          - name: address
+            description: "Address"
+          - name: phone
+            description: "Phone"
+          - name: email
+            description: "Email"
+          - name: insurance_id
+            description: "Insurance Id"
+          - name: primary_care_provider_id
+            description: "Primary Care Provider Id"
+          - name: created_at
+            description: "Created At"
+
+      - name: raw_encounters
+        description: "Raw encounters data"
+        columns:
+          - name: encounter_id
+            description: "Encounter Id"
+          - name: patient_id
+            description: "Patient Id"
+          - name: provider_id
+            description: "Provider Id"
+          - name: department_id
+            description: "Department Id"
+          - name: encounter_type
+            description: "Encounter Type"
+          - name: admission_date
+            description: "Admission Date"
+          - name: discharge_date
+            description: "Discharge Date"
+          - name: status
+            description: "Status"
+          - name: primary_diagnosis_code
+            description: "Primary Diagnosis Code"
+          - name: drg_code
+            description: "Drg Code"
+          - name: total_charges_cents
+            description: "Total Charges Cents"
+          - name: length_of_stay_hours
+            description: "Length Of Stay Hours"
+          - name: readmission_flag
+            description: "Readmission Flag"
+
+      - name: raw_diagnoses
+        description: "Raw diagnoses data"
+        columns:
+          - name: diagnosis_id
+            description: "Diagnosis Id"
+          - name: encounter_id
+            description: "Encounter Id"
+          - name: patient_id
+            description: "Patient Id"
+          - name: icd10_code
+            description: "Icd10 Code"
+          - name: description
+            description: "Description"
+          - name: diagnosis_type
+            description: "Diagnosis Type"
+          - name: present_on_admission
+            description: "Present On Admission"
+          - name: diagnosed_at
+            description: "Diagnosed At"
+
+      - name: raw_procedures
+        description: "Raw procedures data"
+        columns:
+          - name: procedure_id
+            description: "Procedure Id"
+          - name: encounter_id
+            description: "Encounter Id"
+          - name: patient_id
+            description: "Patient Id"
+          - name: provider_id
+            description: "Provider Id"
+          - name: cpt_code
+            description: "Cpt Code"
+          - name: description
+            description: "Description"
+          - name: modifiers
+            description: "Modifiers"
+          - name: charge_cents
+            description: "Charge Cents"
+          - name: performed_at
+            description: "Performed At"
+          - name: status
+            description: "Status"
+
+      - name: raw_medications
+        description: "Raw medications data"
+        columns:
+          - name: medication_id
+            description: "Medication Id"
+          - name: encounter_id
+            description: "Encounter Id"
+          - name: patient_id
+            description: "Patient Id"
+          - name: provider_id
+            description: "Provider Id"
+          - name: ndc_code
+            description: "Ndc Code"
+          - name: drug_name
+            description: "Drug Name"
+          - name: dosage
+            description: "Dosage"
+          - name: route
+            description: "Route"
+          - name: frequency
+            description: "Frequency"
+          - name: prescribed_at
+            description: "Prescribed At"
+          - name: discontinued_at
+            description: "Discontinued At"
+          - name: is_controlled
+            description: "Is Controlled"
+
+      - name: raw_lab_results
+        description: "Raw lab_results data"
+        columns:
+          - name: lab_result_id
+            description: "Lab Result Id"
+          - name: encounter_id
+            description: "Encounter Id"
+          - name: patient_id
+            description: "Patient Id"
+          - name: ordering_provider_id
+            description: "Ordering Provider Id"
+          - name: test_code
+            description: "Test Code"
+          - name: test_name
+            description: "Test Name"
+          - name: result_value
+            description: "Result Value"
+          - name: result_numeric
+            description: "Result Numeric"
+          - name: unit
+            description: "Unit"
+          - name: reference_range_low
+            description: "Reference Range Low"
+          - name: reference_range_high
+            description: "Reference Range High"
+          - name: abnormal_flag
+            description: "Abnormal Flag"
+          - name: collected_at
+            description: "Collected At"
+          - name: resulted_at
+            description: "Resulted At"
+
+      - name: raw_claims
+        description: "Raw claims data"
+        columns:
+          - name: claim_id
+            description: "Claim Id"
+          - name: encounter_id
+            description: "Encounter Id"
+          - name: patient_id
+            description: "Patient Id"
+          - name: payer_name
+            description: "Payer Name"
+          - name: payer_type
+            description: "Payer Type"
+          - name: total_charge_cents
+            description: "Total Charge Cents"
+          - name: allowed_amount_cents
+            description: "Allowed Amount Cents"
+          - name: paid_amount_cents
+            description: "Paid Amount Cents"
+          - name: patient_responsibility_cents
+            description: "Patient Responsibility Cents"
+          - name: status
+            description: "Status"
+          - name: denial_reason
+            description: "Denial Reason"
+          - name: submitted_at
+            description: "Submitted At"
+          - name: adjudicated_at
+            description: "Adjudicated At"
+
+      - name: raw_providers
+        description: "Raw providers data"
+        columns:
+          - name: provider_id
+            description: "Provider Id"
+          - name: full_name
+            description: "Full Name"
+          - name: npi
+            description: "Npi"
+          - name: specialty
+            description: "Specialty"
+          - name: department_id
+            description: "Department Id"
+          - name: license_state
+            description: "License State"
+          - name: is_active
+            description: "Is Active"
+          - name: hired_at
+            description: "Hired At"
+
+      - name: raw_departments
+        description: "Raw departments data"
+        columns:
+          - name: department_id
+            description: "Department Id"
+          - name: department_name
+            description: "Department Name"
+          - name: building
+            description: "Building"
+          - name: floor
+            description: "Floor"
+          - name: bed_count
+            description: "Bed Count"
+          - name: department_type
+            description: "Department Type"
+          - name: is_active
+            description: "Is Active"
+
+  - name: postgres_app
+    description: >
+      Application PostgreSQL tables for MedFlow.
+      Connected via postgres profile target.
+    schema: public
+    database: "medflow_db"
+    tables:
+      - name: patient_portal_accounts
+        description: "Application patient_portal_accounts table"
+        columns:
+          - name: account_id
+            description: "Account Id"
+          - name: patient_id
+            description: "Patient Id"
+          - name: email
+            description: "Email"
+          - name: full_name
+            description: "Full Name"
+          - name: phone
+            description: "Phone"
+          - name: preferred_language
+            description: "Preferred Language"
+          - name: notifications_enabled
+            description: "Notifications Enabled"
+          - name: last_login_at
+            description: "Last Login At"
+          - name: created_at
+            description: "Created At"
+
+      - name: provider_directory
+        description: "Application provider_directory table"
+        columns:
+          - name: directory_id
+            description: "Directory Id"
+          - name: provider_id
+            description: "Provider Id"
+          - name: display_name
+            description: "Display Name"
+          - name: accepting_patients
+            description: "Accepting Patients"
+          - name: bio
+            description: "Bio"
+          - name: photo_url
+            description: "Photo Url"
+          - name: updated_at
+            description: "Updated At"
+
