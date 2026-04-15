@@ -1,0 +1,55 @@
+version: 2
+
+models:
+  - name: vw_patient_summary_deidentified
+    description: >
+      De-identified patient summary view on top of mart_patient_360.
+      Strips all PII/PHI fields so clinical analysts can safely query
+      patient demographics, encounters, and diagnoses without HIPAA-restricted access.
+    columns:
+      - name: patient_hash_id
+        description: "MD5 hash of patient name for anonymous linkage"
+      - name: date_of_birth
+        description: "Patient date of birth"
+      - name: age
+        description: "Calculated patient age in years"
+      - name: diagnosis_code
+        description: "Diagnosis code from the encounter"
+
+  - name: vw_department_daily_census
+    description: >
+      Daily department occupancy snapshot aggregated from mart_department_utilization.
+      Shows active patient and encounter counts per department per day.
+    columns:
+      - name: department_id
+        description: "Department identifier"
+      - name: department_name
+        description: "Department name"
+      - name: floor
+        description: "Building floor"
+      - name: cost_center
+        description: "Department cost center"
+      - name: census_date
+        description: "Date of the census snapshot"
+      - name: active_patients
+        description: "Count of distinct patients active on this day"
+      - name: active_encounters
+        description: "Count of distinct encounters active on this day"
+
+  - name: vw_provider_readmission_overview
+    description: >
+      Provider-level readmission summary from mart_provider_scorecard.
+      Aggregates total encounters, readmissions, and readmission rate per provider.
+    columns:
+      - name: attending_physician_id
+        description: "Provider identifier"
+      - name: primary_diagnosis_code
+        description: "Primary diagnosis for the encounter group"
+      - name: department_id
+        description: "Department identifier"
+      - name: total_encounters
+        description: "Total distinct encounters for this provider"
+      - name: total_readmissions
+        description: "Total distinct 30-day readmission encounters"
+      - name: readmission_rate_pct
+        description: "Readmission rate as a percentage"
